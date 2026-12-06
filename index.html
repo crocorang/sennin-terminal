@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Sennin Terminal</title>
+  <meta name="description" content="A crypto directory of sites for prices, security, token data, charts, and on-chain research. Kept as a simple, editable list." />
+  <meta name="theme-color" content="#0E0E10" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="site-url" content="https://terminal.sennin.me" />
+  <link rel="canonical" href="https://terminal.sennin.me/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sennin Terminal" />
+  <meta property="og:description" content="A crypto directory of sites for prices, security, token data, charts, and on-chain research." />
+  <meta property="og:url" content="https://terminal.sennin.me/" />
+  <meta property="og:site_name" content="Sennin Terminal" />
+  <meta property="og:image" content="https://terminal.sennin.me/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Sennin Terminal, a crypto directory." />
+  <meta property="og:locale" content="en" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sennin Terminal" />
+  <meta name="twitter:description" content="A crypto directory of sites for prices, security, token data, charts, and on-chain research." />
+  <meta name="twitter:image" content="https://terminal.sennin.me/og.png" />
+  <link rel="preconnect" href="https://api.coingecko.com" crossorigin />
+  <link rel="preconnect" href="https://api.alternative.me" crossorigin />
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    @font-face {
+      font-family: "Space Grotesk";
+      src: url("fonts/space-grotesk.woff2") format("woff2");
+      font-weight: 300 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("fonts/inter.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("fonts/jetbrains-mono.woff2") format("woff2");
+      font-weight: 100 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --bg: #0E0E10;
+      --ticker-bg: #0B0B0D;
+      --surface: #1F2126;
+      --surface-hover: #25282e;
+      --border: #2A2D33;
+      --border-strong: #3a3e46;
+      --text: #F5F1EA;
+      --cream: #F5F1EA;
+      --muted: #B7B1A6;
+      --faint: #8A857C;
+      --accent: #F26B1D;
+      --accent-hot: #FF9A3C;
+      --accent-soft: rgba(242, 107, 29, 0.16);
+      --green: #7dba74;
+      --red: #e07070;
+      --radius: 12px;
+      --wrap: 1120px;
+      --font: "Inter", system-ui, sans-serif;
+      --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, monospace;
+      --sticky-h: 0px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--text);
+      background: var(--bg);
+      min-height: 100vh;
+    }
+    a { color: inherit; }
+    .wrap {
+      width: min(var(--wrap), calc(100% - 2rem));
+      margin: 0 auto;
+      padding: 1rem 0 3rem;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: 0;
+      transform: translateY(-140%);
+      background: var(--surface);
+      color: var(--text);
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      z-index: 50;
+    }
+    .skip:focus, .skip:focus-visible {
+      transform: none;
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    button, input, a, .chip { touch-action: manipulation; }
+    :focus { outline: none; }
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    #main:focus, #main:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+    #main { scroll-margin-top: calc(var(--sticky-h) + 0.75rem); }
+
+    .ticker {
+      display: none;
+      margin-bottom: 0.9rem;
+      padding: 0.45rem 0.75rem 0.4rem;
+      background: var(--ticker-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .ticker.is-on { display: block; }
+    .ticker-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.35rem 1rem;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scrollbar-width: thin;
+    }
+    .ticker-item, .ticker-meta {
+      white-space: nowrap;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .ticker-k { font-weight: 600; margin-right: 0.28rem; color: var(--faint); }
+    .ticker-num {
+      font-family: var(--mono);
+      font-weight: 500;
+      color: var(--text);
+      font-size: 0.78rem;
+    }
+    .ticker-chg { margin-left: 0.25rem; }
+    .ticker-up { color: var(--green); }
+    .ticker-down { color: var(--red); }
+    .ticker-credits a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .ticker-credits a:hover { color: var(--accent-hot); text-decoration: underline; }
+
+    .site-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.1rem;
+      flex-wrap: wrap;
+    }
+    .brand-block { min-width: 0; }
+    .brand {
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+      min-width: 0;
+      text-decoration: none;
+    }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .brand-mark img { width: 22px; height: 22px; display: block; }
+    .eyebrow {
+      margin: 0;
+      font-family: var(--mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--faint);
+    }
+    .wordmark {
+      margin: 0.1rem 0 0;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: clamp(1.45rem, 3vw, 1.9rem);
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      text-transform: none;
+    }
+    .byline {
+      margin: 0.35rem 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .byline a {
+      color: var(--cream);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .byline a:hover { color: var(--accent-hot); }
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      margin-left: auto;
+    }
+    .prompt {
+      margin: 0;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--faint);
+    }
+    .lang {
+      display: flex;
+      gap: 0.3rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.15rem;
+    }
+    .lang button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      min-width: 40px;
+      min-height: 36px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #0E0E10;
+    }
+
+    .controls {
+      margin-bottom: 0.85rem;
+    }
+    .search-label { display: block; margin: 0 0 0.35rem; color: var(--muted); font-size: 0.85rem; }
+    .search-wrap { position: relative; }
+    .search-wrap input {
+      width: 100%;
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--mono);
+      font-size: 0.95rem;
+      border-radius: 10px;
+      min-height: 44px;
+      padding: 0.55rem 0.85rem;
+    }
+    .search-wrap input:hover { border-color: var(--border-strong); }
+    .search-wrap input:focus-visible {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    .search-hint {
+      position: absolute;
+      right: 0.7rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--faint);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.05rem 0.35rem;
+      pointer-events: none;
+    }
+    .chips, .subs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.7rem;
+    }
+    .chip {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font: inherit;
+      font-size: 0.82rem;
+      min-height: 40px;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .chip:hover { background: var(--surface-hover); color: var(--text); border-color: var(--border-strong); }
+    .chip[aria-pressed="true"] {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--cream);
+    }
+    .count {
+      margin: 0.55rem 0 0;
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--faint);
+    }
+    .count[aria-live] { }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.7rem;
+    }
+    @media (min-width: 700px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .chips { flex-wrap: wrap; overflow: visible; }
+    }
+    @media (min-width: 1100px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 0.95rem 0.8rem;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .card:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+    .card-top {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.28rem;
+      min-width: 0;
+    }
+    .card-name {
+      margin: 0;
+      font-family: var(--display);
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.25;
+    }
+    .card-name a { text-decoration: none; }
+    .card-name a:hover { color: var(--accent-hot); }
+    .card-domain {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: var(--faint);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 100%;
+    }
+    .card-desc {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    @media (min-width: 700px) {
+      .card-desc { -webkit-line-clamp: 1; }
+    }
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 0.25rem;
+    }
+    .pill {
+      font-size: 0.68rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      padding: 0.14rem 0.45rem;
+      background: #2a2d33;
+      color: var(--muted);
+    }
+    .pill-draft { color: #0E0E10; background: var(--accent-hot); }
+    .pill-ref {
+      text-transform: none;
+      letter-spacing: 0.01em;
+      color: var(--accent-hot);
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+    .pill-free { color: #b6e0b0; background: rgba(125, 186, 116, 0.14); }
+    .pill-freemium { color: var(--accent-hot); background: var(--accent-soft); }
+    .pill-paid { color: #f0d29a; background: rgba(242, 107, 29, 0.12); }
+    .card-path {
+      margin-left: auto;
+      font-size: 0.72rem;
+      color: var(--faint);
+    }
+    .visit {
+      color: var(--accent);
+      font-weight: 650;
+      font-size: 0.88rem;
+      text-decoration: none;
+      margin-left: auto;
+    }
+    .visit:hover { color: var(--accent-hot); text-decoration: underline; }
+
+    .empty, .error {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem 1rem;
+      color: var(--muted);
+    }
+    .error { color: var(--cream); }
+    .hint { color: var(--faint); font-size: 0.9rem; }
+
+    .site-footer {
+      margin-top: 2.4rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .site-footer a { color: var(--cream); text-decoration: none; font-weight: 600; }
+    .site-footer a:hover { color: var(--accent-hot); text-decoration: underline; }
+    .site-footer p { margin: 0.35rem 0; }
+    .recap {
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--faint);
+    }
+
+    @media (max-width: 699px) {
+      .controls {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--bg);
+        padding: 0.45rem 0 0.55rem;
+        padding-top: max(0.45rem, env(safe-area-inset-top));
+        margin-left: -0.15rem;
+        margin-right: -0.15rem;
+        padding-left: 0.15rem;
+        padding-right: 0.15rem;
+        border-bottom: 1px solid var(--border);
+      }
+      .chips, .subs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scrollbar-width: thin;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 0.15rem;
+      }
+      .chip { min-height: 44px; flex: 0 0 auto; }
+      .search-hint { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main" id="skip">Skip to tools</a>
+  <div class="wrap">
+    <aside id="ticker" class="ticker" hidden>
+      <div class="ticker-row" id="ticker-row"></div>
+    </aside>
+    <header class="site-header">
+      <div class="brand-block">
+        <a class="brand" href="https://sennin.me" rel="noopener noreferrer">
+          <span class="brand-mark" aria-hidden="true"><img src="favicon.svg" alt="" width="22" height="22" /></span>
+          <span>
+            <p class="eyebrow" id="eyebrow">Crypto directory</p>
+            <h1 class="wordmark" lang="en" translate="no">SENNIN TERMINAL</h1>
+          </span>
+        </a>
+        <p class="byline">by <a href="https://x.com/huseyin1tekin" target="_blank" rel="noopener noreferrer">@huseyin1tekin</a></p>
+      </div>
+      <div class="header-tools">
+        <p class="prompt" id="prompt">sennin@terminal:~$ tools --all</p>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" id="lang-en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="controls" id="controls">
+      <label class="search-label visually-hidden" for="q" id="search-label">Search tools</label>
+      <div class="search-wrap">
+        <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="> search tools..." />
+        <span class="search-hint" aria-hidden="true">/</span>
+      </div>
+      <div class="chips" id="cats" role="group" aria-label="Categories"></div>
+      <div class="subs" id="subs" role="group" hidden></div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <div class="grid" id="grid"></div>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <p><a href="https://sennin.me" rel="noopener noreferrer" id="built-by">Built by Sennin</a>
+        · <a href="https://x.com/huseyin1tekin" target="_blank" rel="noopener noreferrer">@huseyin1tekin</a></p>
+      <p id="disclosure">Some links are invite or referral links and are labelled as such.</p>
+      <p id="checked"></p>
+      <div class="recap">
+        <p id="recap-label">CT Recap</p>
+        <p>
+          <a href="https://ctrecap.substack.com" target="_blank" rel="noopener noreferrer">ctrecap.substack.com</a>
+          ·
+          <a href="https://t.me/+6cOAmdWRzAgzMjI0" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var SHOW_UNAPPROVED = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+      var LABELS = {
+        access: {
+          free: { en: "Free", tr: "Ücretsiz" },
+          freemium: { en: "Freemium", tr: "Freemium" },
+          paid: { en: "Paid", tr: "Ücretli" }
+        },
+        ref_kind: {
+          invite: { en: "Invite link", tr: "Davet linki" },
+          referral: { en: "Referral link", tr: "Referans linki" }
+        }
+      };
+      var I18N = {
+        en: {
+          eyebrow: "Crypto directory",
+          skip: "Skip to tools",
+          searchLabel: "Search tools",
+          searchPlaceholder: "> search tools...",
+          all: "All",
+          visit: "Visit",
+          draft: "Draft",
+          count: "{n} of {total} tools",
+          empty: "No tools match that search.",
+          loadError: "The list could not be loaded.",
+          loadHint: "Serve this folder over http (for example: python3 -m http.server) and keep data/tools.json next to this page. Opening the file directly in a browser often blocks that request.",
+          builtBy: "Built by Sennin",
+          disclosure: "Some links are invite or referral links and are labelled as such.",
+          checked: "List last checked {date}.",
+          recap: "CT Recap",
+          tickerBtc: "BTC",
+          tickerEth: "ETH",
+          tickerMcap: "Market cap",
+          tickerFng: "Fear and Greed",
+          tickerAsOf: "as of ",
+          tickerCredits: "Data:"
+        },
+        tr: {
+          eyebrow: "Kripto rehberi",
+          skip: "Araçlara geç",
+          searchLabel: "Araçlarda ara",
+          searchPlaceholder: "> araçlarda ara...",
+          all: "Tümü",
+          visit: "Ziyaret et",
+          draft: "Taslak",
+          count: "{n} / {total} araç",
+          empty: "Bu aramaya uyan araç yok.",
+          loadError: "Liste yüklenemedi.",
+          loadHint: "Bu klasörü http üzerinden sunun (örnek: python3 -m http.server) ve data/tools.json dosyasının bu sayfanın yanında olduğundan emin olun. Dosyayı doğrudan tarayıcıda açmak bu isteği genellikle engeller.",
+          builtBy: "Sennin tarafından yapıldı",
+          disclosure: "Bazı bağlantılar davet veya referans linkidir ve bu şekilde işaretlenmiştir.",
+          checked: "Liste son kontrol tarihi: {date}.",
+          recap: "CT Recap",
+          tickerBtc: "BTC",
+          tickerEth: "ETH",
+          tickerMcap: "Piyasa değeri",
+          tickerFng: "Korku ve Açgözlülük",
+          tickerAsOf: " itibarıyla",
+          tickerCredits: "Veri:"
+        }
+      };
+      var FNG_TR = {
+        "Extreme Fear": "Aşırı korku",
+        "Fear": "Korku",
+        "Neutral": "Nötr",
+        "Greed": "Açgözlülük",
+        "Extreme Greed": "Aşırı açgözlülük"
+      };
+
+      var state = { lang: "en", q: "", cat: "", sub: "" };
+      var data = { meta: {}, categories: [], tools: [] };
+      var catMap = {};
+      var el = {
+        skip: document.getElementById("skip"),
+        eyebrow: document.getElementById("eyebrow"),
+        searchLabel: document.getElementById("search-label"),
+        search: document.getElementById("q"),
+        cats: document.getElementById("cats"),
+        subs: document.getElementById("subs"),
+        count: document.getElementById("count"),
+        grid: document.getElementById("grid"),
+        langEn: document.getElementById("lang-en"),
+        langTr: document.getElementById("lang-tr"),
+        ticker: document.getElementById("ticker"),
+        tickerRow: document.getElementById("ticker-row"),
+        builtBy: document.getElementById("built-by"),
+        disclosure: document.getElementById("disclosure"),
+        checked: document.getElementById("checked"),
+        recap: document.getElementById("recap-label")
+      };
+
+      function isTr() { return state.lang === "tr"; }
+      function txt() { return I18N[isTr() ? "tr" : "en"]; }
+      function escapeHtml(s) {
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+      }
+      function labelOf(c) { return c ? (isTr() ? (c.name_tr || c.name) : (c.name || c.name_tr)) : ""; }
+      function subOf(catId, subId) {
+        var c = catMap[catId];
+        if (!c) return "";
+        var s = (c.subs || []).filter(function (x) { return x.id === subId; })[0];
+        return s ? labelOf(s) : "";
+      }
+      function accessLabel(access) {
+        var row = LABELS.access[access];
+        if (!row) return "";
+        return isTr() ? row.tr : row.en;
+      }
+      function refLabel(kind) {
+        var row = LABELS.ref_kind[kind] || LABELS.ref_kind.referral;
+        return isTr() ? row.tr : row.en;
+      }
+      function hostOf(u) {
+        try {
+          var h = new URL(u).hostname.replace(/^www\./, "");
+          return h;
+        } catch (e) { return ""; }
+      }
+      function categoryList() {
+        var order = (data.meta && data.meta.category_order) || [];
+        var map = {};
+        (data.categories || []).forEach(function (c) { map[c.id] = c; });
+        if (!order.length) return data.categories || [];
+        return order.map(function (id) { return map[id]; }).filter(Boolean);
+      }
+      function emptySubSet() {
+        var set = {};
+        ((data.meta && data.meta.empty_subs) || []).forEach(function (s) {
+          set[s.category + ":" + s.sub] = true;
+        });
+        return set;
+      }
+
+      function applyChrome() {
+        var i = txt();
+        document.documentElement.lang = isTr() ? "tr" : "en";
+        var loc = document.querySelector('meta[property="og:locale"]');
+        if (loc) loc.setAttribute("content", isTr() ? "tr_TR" : "en");
+        if (el.eyebrow) el.eyebrow.textContent = i.eyebrow;
+        if (el.skip) el.skip.textContent = i.skip;
+        if (el.searchLabel) el.searchLabel.textContent = i.searchLabel;
+        if (el.search) el.search.placeholder = i.searchPlaceholder;
+        if (el.langEn) el.langEn.setAttribute("aria-pressed", state.lang === "en" ? "true" : "false");
+        if (el.langTr) el.langTr.setAttribute("aria-pressed", state.lang === "tr" ? "true" : "false");
+        if (el.builtBy) el.builtBy.textContent = i.builtBy;
+        if (el.disclosure) el.disclosure.textContent = i.disclosure;
+        if (el.recap) el.recap.textContent = i.recap;
+        if (el.checked) {
+          var raw = data.meta && data.meta.checked_at;
+          if (raw) {
+            var pretty = raw;
+            try {
+              var dt = new Date(raw + (raw.length <= 10 ? "T00:00:00Z" : ""));
+              if (!isNaN(dt.getTime())) {
+                pretty = new Intl.DateTimeFormat(isTr() ? "tr-TR" : "en-GB", {
+                  year: "numeric", month: "short", day: "numeric", timeZone: "UTC"
+                }).format(dt);
+              }
+            } catch (e) {}
+            el.checked.textContent = i.checked.replace("{date}", pretty);
+          } else {
+            el.checked.textContent = "";
+          }
+        }
+        renderTicker();
+      }
+
+      var TICKER_STORE = "sennin-terminal-ticker";
+      var TICKER_PRICE_URL = "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true";
+      var TICKER_GLOBAL_URL = "https://api.coingecko.com/api/v3/global";
+      var TICKER_FNG_URL = "https://api.alternative.me/fng/";
+      var tickerState = { data: null, livePrices: false, liveFng: false, timer: null };
+
+      function tickerValid(d) {
+        return !!(
+          d && d.btc && d.eth && d.market_cap && d.fear_greed &&
+          isFinite(Number(d.btc.usd)) && isFinite(Number(d.btc.change_24h)) &&
+          isFinite(Number(d.eth.usd)) && isFinite(Number(d.eth.change_24h)) &&
+          isFinite(Number(d.market_cap.usd)) && isFinite(Number(d.market_cap.change_24h)) &&
+          isFinite(Number(d.fear_greed.value)) && d.fear_greed.label
+        );
+      }
+      function saveTickerLocal(d) {
+        try { localStorage.setItem(TICKER_STORE, JSON.stringify(d)); } catch (e) {}
+      }
+      function loadTickerLocal() {
+        try {
+          var raw = localStorage.getItem(TICKER_STORE);
+          if (!raw) return null;
+          var d = JSON.parse(raw);
+          return tickerValid(d) ? d : null;
+        } catch (e) { return null; }
+      }
+      function formatUsd(n) {
+        n = Number(n);
+        var opts = n >= 1000 ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 };
+        return "$" + Math.abs(n).toLocaleString("en-US", opts);
+      }
+      function formatMcap(n) {
+        n = Number(n);
+        var abs = Math.abs(n);
+        var val, suffix;
+        if (abs >= 1e12) { val = n / 1e12; suffix = "T"; }
+        else if (abs >= 1e9) { val = n / 1e9; suffix = "B"; }
+        else if (abs >= 1e6) { val = n / 1e6; suffix = "M"; }
+        else { return formatUsd(n); }
+        return "$" + val.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + suffix;
+      }
+      function formatChg(n) {
+        n = Number(n);
+        var sign = n > 0 ? "+" : n < 0 ? "-" : "";
+        return sign + Math.abs(n).toFixed(2) + "%";
+      }
+      function formatAsOf(iso) {
+        var d = new Date(iso);
+        if (isNaN(d.getTime())) return "";
+        return new Intl.DateTimeFormat("en-GB", {
+          hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "UTC"
+        }).format(d);
+      }
+      function tickerItem(label, valueHtml) {
+        return '<span class="ticker-item"><span class="ticker-k">' + escapeHtml(label) + "</span>" + valueHtml + "</span>";
+      }
+      function chgHtml(n) {
+        var cls = Number(n) > 0 ? "ticker-up" : Number(n) < 0 ? "ticker-down" : "";
+        return '<span class="ticker-num ticker-chg ' + cls + '">' + escapeHtml(formatChg(n)) + "</span>";
+      }
+      function fngLabel(label) {
+        if (isTr() && FNG_TR[label]) return FNG_TR[label];
+        return label;
+      }
+      function renderTicker() {
+        if (!el.ticker || !el.tickerRow) return;
+        var d = tickerState.data;
+        if (!tickerValid(d)) {
+          el.ticker.hidden = true;
+          el.ticker.classList.remove("is-on");
+          el.tickerRow.replaceChildren();
+          return;
+        }
+        var i = txt();
+        var live = tickerState.livePrices && tickerState.liveFng;
+        var parts = [];
+        parts.push(tickerItem(i.tickerBtc, '<span class="ticker-num">' + escapeHtml(formatUsd(d.btc.usd)) + "</span>" + chgHtml(d.btc.change_24h)));
+        parts.push(tickerItem(i.tickerEth, '<span class="ticker-num">' + escapeHtml(formatUsd(d.eth.usd)) + "</span>" + chgHtml(d.eth.change_24h)));
+        parts.push(tickerItem(i.tickerMcap, '<span class="ticker-num">' + escapeHtml(formatMcap(d.market_cap.usd)) + "</span>" + chgHtml(d.market_cap.change_24h)));
+        parts.push(tickerItem(i.tickerFng, '<span class="ticker-num">' + escapeHtml(String(d.fear_greed.value)) + '</span> <span class="ticker-num">' + escapeHtml(fngLabel(d.fear_greed.label)) + '</span>'));
+        if (!live && d.updated) {
+          var clock = formatAsOf(d.updated);
+          if (clock) {
+            var asOf = isTr() ? (clock + " UTC" + i.tickerAsOf) : (i.tickerAsOf + clock + " UTC");
+            parts.push('<span class="ticker-meta">' + escapeHtml(asOf) + "</span>");
+          }
+        }
+        parts.push(
+          '<span class="ticker-meta ticker-credits">' + escapeHtml(i.tickerCredits) +
+          ' <a href="https://www.coingecko.com/" target="_blank" rel="noopener noreferrer">CoinGecko</a>, ' +
+          '<a href="https://alternative.me/" target="_blank" rel="noopener noreferrer">alternative.me</a></span>'
+        );
+        el.tickerRow.innerHTML = parts.join("");
+        el.ticker.hidden = false;
+        el.ticker.classList.add("is-on");
+      }
+      function mergeTicker(base, extra) {
+        var out = base ? JSON.parse(JSON.stringify(base)) : {};
+        if (!extra) return out;
+        if (extra.btc) out.btc = extra.btc;
+        if (extra.eth) out.eth = extra.eth;
+        if (extra.market_cap) out.market_cap = extra.market_cap;
+        if (extra.fear_greed) out.fear_greed = extra.fear_greed;
+        if (extra.updated) out.updated = extra.updated;
+        return out;
+      }
+      function pricesFromCoinGecko(price, globalData) {
+        var btc = price.bitcoin || {};
+        var eth = price.ethereum || {};
+        var g = (globalData.data) || {};
+        return {
+          btc: { usd: Number(btc.usd), change_24h: Number(btc.usd_24h_change) },
+          eth: { usd: Number(eth.usd), change_24h: Number(eth.usd_24h_change) },
+          market_cap: {
+            usd: Number((g.total_market_cap || {}).usd),
+            change_24h: Number(g.market_cap_change_percentage_24h_usd)
+          },
+          updated: new Date().toISOString()
+        };
+      }
+      function fngFromAlt(json) {
+        var row = (json.data && json.data[0]) || {};
+        return {
+          fear_greed: { value: Number(row.value), label: String(row.value_classification || "").trim() },
+          updated: new Date().toISOString()
+        };
+      }
+      function fetchJson(url) {
+        return fetch(url, { cache: "no-store" }).then(function (res) {
+          if (!res.ok) throw new Error("bad status");
+          return res.json();
+        });
+      }
+      function fetchLivePrices() {
+        return Promise.all([fetchJson(TICKER_PRICE_URL), fetchJson(TICKER_GLOBAL_URL)]).then(function (pair) {
+          return pricesFromCoinGecko(pair[0], pair[1]);
+        });
+      }
+      function applyTickerData(d, flags) {
+        if (!tickerValid(d)) return false;
+        tickerState.data = d;
+        tickerState.livePrices = !!(flags && flags.livePrices);
+        tickerState.liveFng = !!(flags && flags.liveFng);
+        saveTickerLocal(d);
+        renderTicker();
+        return true;
+      }
+      function fillTicker() {
+        var fileData = null;
+        var localData = loadTickerLocal();
+        return fetch("data/ticker.json", { cache: "no-store" })
+          .then(function (res) { return res.ok ? res.json() : null; })
+          .catch(function () { return null; })
+          .then(function (file) {
+            fileData = tickerValid(file) ? file : null;
+            return Promise.allSettled([
+              fetchLivePrices(),
+              fetchJson(TICKER_FNG_URL).then(fngFromAlt)
+            ]);
+          })
+          .then(function (results) {
+            var livePrices = results[0].status === "fulfilled" ? results[0].value : null;
+            var liveFng = results[1].status === "fulfilled" ? results[1].value : null;
+            var d = null;
+            var flags = { livePrices: false, liveFng: false };
+            if (livePrices && liveFng) {
+              d = mergeTicker(livePrices, liveFng);
+              d.updated = livePrices.updated;
+              flags.livePrices = true;
+              flags.liveFng = true;
+            } else {
+              var fallback = fileData || localData;
+              d = mergeTicker(null, localData);
+              d = mergeTicker(d, fileData);
+              if (livePrices) { d = mergeTicker(d, livePrices); flags.livePrices = true; }
+              if (liveFng) { d = mergeTicker(d, liveFng); flags.liveFng = true; }
+              if (fallback && fallback.updated) d.updated = fallback.updated;
+            }
+            if (!applyTickerData(d, flags)) renderTicker();
+          });
+      }
+      function refreshTickerPrices() {
+        return fetchLivePrices().then(function (livePrices) {
+          if (!livePrices) return;
+          var d = mergeTicker(tickerState.data, livePrices);
+          applyTickerData(d, { livePrices: true, liveFng: tickerState.liveFng });
+        }).catch(function () {
+          if (tickerState.data) { tickerState.livePrices = false; renderTicker(); }
+        });
+      }
+      function startTickerTimer() {
+        if (tickerState.timer) clearInterval(tickerState.timer);
+        tickerState.timer = setInterval(function () {
+          if (document.visibilityState === "hidden") return;
+          refreshTickerPrices();
+        }, 60000);
+      }
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState === "visible") refreshTickerPrices();
+      });
+
+      function visibleTools() {
+        var list = data.tools || [];
+        if (!SHOW_UNAPPROVED) {
+          list = list.filter(function (t) { return t.status === "approved"; });
+        }
+        var q = state.q.toLowerCase();
+        return list.filter(function (t) {
+          if (state.cat && t.category !== state.cat) return false;
+          if (state.sub && t.sub !== state.sub) return false;
+          if (!q) return true;
+          var c = catMap[t.category];
+          var hay = [
+            t.name, t.desc, t.desc_tr, t.category, t.sub, t.id,
+            labelOf(c), c && c.name, c && c.name_tr, subOf(t.category, t.sub),
+            hostOf(t.official_url || t.url), hostOf(t.url)
+          ].join(" ").toLowerCase();
+          return hay.indexOf(q) !== -1;
+        });
+      }
+
+      function renderChips() {
+        var cats = categoryList();
+        var html = '<button type="button" class="chip" data-cat="" aria-pressed="' + (state.cat ? "false" : "true") + '">' + escapeHtml(txt().all) + "</button>";
+        cats.forEach(function (c) {
+          html += '<button type="button" class="chip" data-cat="' + escapeHtml(c.id) + '" aria-pressed="' + (state.cat === c.id ? "true" : "false") + '">' + escapeHtml(labelOf(c)) + "</button>";
+        });
+        el.cats.innerHTML = html;
+        var hidden = emptySubSet();
+        var c = catMap[state.cat];
+        var subs = (c && c.subs) || [];
+        var visibleSubs = subs.filter(function (s) { return !hidden[state.cat + ":" + s.id]; });
+        if (!state.cat || !visibleSubs.length) {
+          el.subs.hidden = true;
+          el.subs.innerHTML = "";
+          el.subs.removeAttribute("aria-label");
+          return;
+        }
+        var sh = '<button type="button" class="chip" data-sub="" aria-pressed="' + (state.sub ? "false" : "true") + '">' + escapeHtml(txt().all) + "</button>";
+        visibleSubs.forEach(function (s) {
+          sh += '<button type="button" class="chip" data-sub="' + escapeHtml(s.id) + '" aria-pressed="' + (state.sub === s.id ? "true" : "false") + '">' + escapeHtml(labelOf(s)) + "</button>";
+        });
+        el.subs.innerHTML = sh;
+        el.subs.hidden = false;
+        el.subs.setAttribute("aria-label", labelOf(c));
+      }
+
+      function render() {
+        applyChrome();
+        renderChips();
+        var list = visibleTools();
+        var totalVisible = (data.tools || []).filter(function (t) {
+          return SHOW_UNAPPROVED || t.status === "approved";
+        }).length;
+        el.count.textContent = txt().count.replace("{n}", String(list.length)).replace("{total}", String(totalVisible));
+        if (!list.length) {
+          el.grid.innerHTML = '<div class="empty">' + escapeHtml(txt().empty) + "</div>";
+          return;
+        }
+        var order = (data.meta && data.meta.category_order) || [];
+        var catOrder = {};
+        order.forEach(function (id, i) { catOrder[id] = i; });
+        var subOrder = {};
+        (data.categories || []).forEach(function (c) {
+          (c.subs || []).forEach(function (s, j) { subOrder[c.id + ":" + s.id] = j; });
+        });
+        list = list.slice().sort(function (a, b) {
+          var ca = catOrder[a.category] != null ? catOrder[a.category] : 99;
+          var cb = catOrder[b.category] != null ? catOrder[b.category] : 99;
+          if (ca !== cb) return ca - cb;
+          var sa = subOrder[a.category + ":" + (a.sub || "")] || 0;
+          var sb = subOrder[b.category + ":" + (b.sub || "")] || 0;
+          if (sa !== sb) return sa - sb;
+          return String(a.name).localeCompare(String(b.name));
+        });
+        el.grid.innerHTML = list.map(function (t) {
+          var href = t.url;
+          var domain = hostOf(t.official_url || t.url) || hostOf(t.url);
+          var desc = isTr() ? (t.desc_tr || t.desc) : (t.desc || t.desc_tr);
+          var acc = accessLabel(t.access);
+          var pills = "";
+          if (SHOW_UNAPPROVED && t.status && t.status !== "approved") {
+            pills += '<span class="pill pill-draft">' + escapeHtml(txt().draft) + "</span>";
+          }
+          if (acc) {
+            pills += '<span class="pill pill-' + escapeHtml(t.access) + '">' + escapeHtml(acc) + "</span>";
+          }
+          if (t.ref) {
+            pills += '<span class="pill pill-ref">' + escapeHtml(refLabel(t.ref_kind)) + "</span>";
+          }
+          var path = labelOf(catMap[t.category] || { name: t.category });
+          var subName = subOf(t.category, t.sub);
+          if (subName) path += " / " + subName;
+          var rel = t.ref ? "sponsored noopener noreferrer" : "noopener noreferrer";
+          return (
+            '<article class="card">' +
+              '<div class="card-top">' +
+                '<h2 class="card-name" translate="no"><a href="' + escapeHtml(href) + '" target="_blank" rel="' + rel + '">' + escapeHtml(t.name) + "</a></h2>" +
+                (domain ? '<div class="card-domain" translate="no">' + escapeHtml(domain) + "</div>" : "") +
+              "</div>" +
+              (desc ? '<p class="card-desc">' + escapeHtml(desc) + "</p>" : "") +
+              '<div class="card-meta">' + pills +
+                '<span class="card-path">' + escapeHtml(path) + "</span>" +
+                '<a class="visit" href="' + escapeHtml(href) + '" target="_blank" rel="' + rel + '">' + escapeHtml(txt().visit) + "</a>" +
+              "</div>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      function showError() {
+        el.grid.innerHTML = '<div class="error"><p>' + escapeHtml(txt().loadError) + "</p><p class=\"hint\">" + escapeHtml(txt().loadHint) + "</p></div>";
+      }
+
+      function writeUrl() {
+        var p = new URLSearchParams();
+        if (state.q) p.set("q", state.q);
+        if (state.cat) p.set("cat", state.cat);
+        if (state.sub) p.set("sub", state.sub);
+        if (state.lang === "tr") p.set("lang", "tr");
+        var qs = p.toString();
+        var next = location.pathname + (qs ? "?" + qs : "") + location.hash;
+        history.replaceState(null, "", next);
+      }
+      function readUrl() {
+        var p = new URLSearchParams(location.search);
+        state.q = p.get("q") || "";
+        state.cat = p.get("cat") || "";
+        state.sub = p.get("sub") || "";
+        var lang = p.get("lang");
+        if (lang === "tr" || lang === "en") {
+          state.lang = lang;
+          try { localStorage.setItem("sennin-terminal-lang", lang); } catch (e) {}
+        } else {
+          try {
+            var saved = localStorage.getItem("sennin-terminal-lang");
+            if (saved === "tr" || saved === "en") state.lang = saved;
+          } catch (e) {}
+        }
+        if (el.search) el.search.value = state.q;
+      }
+      function setLang(lang) {
+        state.lang = lang === "tr" ? "tr" : "en";
+        try { localStorage.setItem("sennin-terminal-lang", state.lang); } catch (e) {}
+        writeUrl();
+        render();
+      }
+
+      el.cats.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-cat]");
+        if (!btn) return;
+        state.cat = btn.getAttribute("data-cat") || "";
+        state.sub = "";
+        writeUrl();
+        render();
+      });
+      el.subs.addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-sub]");
+        if (!btn) return;
+        state.sub = btn.getAttribute("data-sub") || "";
+        writeUrl();
+        render();
+      });
+      el.search.addEventListener("input", function () {
+        state.q = el.search.value.trim();
+        writeUrl();
+        render();
+      });
+      el.langEn.addEventListener("click", function () { setLang("en"); });
+      el.langTr.addEventListener("click", function () { setLang("tr"); });
+      document.addEventListener("keydown", function (e) {
+        if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
+        var tag = (e.target && e.target.tagName) || "";
+        if (tag === "INPUT" || tag === "TEXTAREA" || (e.target && e.target.isContentEditable)) return;
+        e.preventDefault();
+        el.search.focus();
+      });
+
+      function setStickyVar() {
+        var box = document.getElementById("controls");
+        if (!box) return;
+        var h = box.getBoundingClientRect().height;
+        document.documentElement.style.setProperty("--sticky-h", h + "px");
+      }
+      window.addEventListener("resize", setStickyVar);
+
+      readUrl();
+      fillTicker().finally(function () { startTickerTimer(); });
+      fetch("data/tools.json", { cache: "no-store" })
+        .then(function (res) {
+          if (!res.ok) throw new Error("bad status");
+          return res.json();
+        })
+        .then(function (json) {
+          data = json || { meta: {}, categories: [], tools: [] };
+          catMap = {};
+          (data.categories || []).forEach(function (c) { catMap[c.id] = c; });
+          render();
+          setStickyVar();
+        })
+        .catch(function () {
+          applyChrome();
+          showError();
+        });
+    })();
+  </script>
+</body>
+</html>
