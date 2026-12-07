@@ -346,13 +346,40 @@
     }
     .card:hover { background: var(--surface-hover); border-color: var(--border-strong); }
     .card-top {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0.28rem;
+      display: grid;
+      grid-template-columns: 24px minmax(0, 1fr);
+      column-gap: 0.55rem;
+      row-gap: 0.28rem;
+      align-items: start;
       min-width: 0;
     }
+    .card-logo,
+    .card-logo-fallback {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      grid-column: 1;
+      grid-row: 1;
+    }
+    .card-logo {
+      object-fit: contain;
+      background: #16181c;
+      box-shadow: inset 0 0 0 1px rgba(245, 241, 234, 0.08);
+    }
+    .card-logo-fallback {
+      display: grid;
+      place-items: center;
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 0.72rem;
+      line-height: 1;
+      color: var(--cream);
+      background: var(--border);
+      user-select: none;
+    }
     .card-name {
+      grid-column: 2;
+      grid-row: 1;
       margin: 0;
       font-family: var(--display);
       font-weight: 600;
@@ -362,6 +389,8 @@
     .card-name a { text-decoration: none; }
     .card-name a:hover { color: var(--accent-hot); }
     .card-domain {
+      grid-column: 2;
+      grid-row: 2;
       font-family: var(--mono);
       font-size: 0.72rem;
       color: var(--faint);
@@ -1044,7 +1073,7 @@
           if (sa !== sb) return sa - sb;
           return String(a.name).localeCompare(String(b.name));
         });
-        el.grid.innerHTML = list.map(function (t) {
+        el.grid.innerHTML = list.map(function (t, i) {
           var href = t.url;
           var domain = hostOf(t.official_url || t.url) || hostOf(t.url);
           var desc = isTr() ? (t.desc_tr || t.desc) : (t.desc || t.desc_tr);
@@ -1063,9 +1092,18 @@
           var subName = subOf(t.category, t.sub);
           if (subName) path += " / " + subName;
           var rel = t.ref ? "sponsored noopener noreferrer" : "noopener noreferrer";
+          var logoHtml;
+          if (t.logo) {
+            logoHtml = '<img class="card-logo" src="' + escapeHtml(t.logo) + '" width="24" height="24" alt="" decoding="async"' +
+              (i < 9 ? "" : ' loading="lazy"') + ">";
+          } else {
+            var letter = String(t.name || "?").trim().charAt(0).toUpperCase() || "?";
+            logoHtml = '<span class="card-logo-fallback" aria-hidden="true">' + escapeHtml(letter) + "</span>";
+          }
           return (
             '<article class="card">' +
               '<div class="card-top">' +
+                logoHtml +
                 '<h2 class="card-name" translate="no"><a href="' + escapeHtml(href) + '" target="_blank" rel="' + rel + '">' + escapeHtml(t.name) + "</a></h2>" +
                 (domain ? '<div class="card-domain" translate="no">' + escapeHtml(domain) + "</div>" : "") +
               "</div>" +

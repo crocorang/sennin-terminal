@@ -61,6 +61,8 @@ def build(src: Path, include_bitcoin: bool = INCLUDE_BITCOIN_ORG, approve_all: b
         if not include_bitcoin and t["name"] in BITCOIN_NAMES:
             continue
         out = {k: t.get(k) for k in PUBLIC_TOOL_KEYS}
+        if t.get("logo"):
+            out["logo"] = t["logo"]
         if t.get("ref"):
             out["ref_kind"] = t.get("ref_kind") or "referral"
         else:
