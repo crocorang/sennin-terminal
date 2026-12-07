@@ -5,7 +5,7 @@
     "checked_at": "2026-12-06",
     "schema_version": 2,
     "default_lang": "en",
-    "count": 127,
+    "count": 128,
     "category_order": [
       "market",
       "security",
@@ -1614,6 +1614,21 @@
       "status": "approved",
       "added": "2026-12-06",
       "logo": "assets/logos/ethos.png"
+    },
+    {
+      "id": "frontrun",
+      "name": "Frontrun",
+      "url": "https://www.frontrun.pro/",
+      "official_url": "https://www.frontrun.pro/",
+      "category": "social-mindshare",
+      "sub": "",
+      "desc": "Chrome extension that adds wallet labels and X insights, plus an onchain trading wallet on terminals such as Axiom, GMGN and Dexscreener.",
+      "desc_tr": "Cüzdan etiketleri ve X bilgileri ekleyen bir Chrome eklentisi. Axiom, GMGN ve Dexscreener gibi terminallerde zincir üstü al-sat cüzdanı da sunar.",
+      "access": "freemium",
+      "ref": false,
+      "status": "draft",
+      "added": "2026-12-07",
+      "logo": "assets/logos/frontrun.png"
     },
     {
       "id": "futurepost",
