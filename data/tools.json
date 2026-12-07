@@ -424,7 +424,8 @@
       "access": "unknown",
       "ref": false,
       "status": "approved",
-      "added": "2026-12-06"
+      "added": "2026-12-06",
+      "logo": "assets/logos/sosovalue.png"
     },
     {
       "id": "bitcoin-org-avoid-scams",
@@ -708,7 +709,8 @@
       "access": "freemium",
       "ref": false,
       "status": "approved",
-      "added": "2026-12-06"
+      "added": "2026-12-06",
+      "logo": "assets/logos/tokenomist.png"
     },
     {
       "id": "coinmarketcal",
@@ -1007,7 +1009,8 @@
       "access": "freemium",
       "ref": false,
       "status": "approved",
-      "added": "2026-12-06"
+      "added": "2026-12-06",
+      "logo": "assets/logos/arkham.png"
     },
     {
       "id": "bubblemaps",
@@ -1081,7 +1084,8 @@
       "access": "freemium",
       "ref": false,
       "status": "approved",
-      "added": "2026-12-06"
+      "added": "2026-12-06",
+      "logo": "assets/logos/cryptoquant.png"
     },
     {
       "id": "dune",
@@ -1654,7 +1658,8 @@
       "ref": true,
       "status": "approved",
       "added": "2026-12-06",
-      "ref_kind": "invite"
+      "ref_kind": "invite",
+      "logo": "assets/logos/kaito.png"
     },
     {
       "id": "lunarcrush",
@@ -1683,7 +1688,8 @@
       "access": "freemium",
       "ref": false,
       "status": "approved",
-      "added": "2026-12-06"
+      "added": "2026-12-06",
+      "logo": "assets/logos/sorsa.png"
     },
     {
       "id": "binance-research",
