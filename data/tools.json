@@ -5,7 +5,7 @@
     "checked_at": "2026-12-06",
     "schema_version": 2,
     "default_lang": "en",
-    "count": 128,
+    "count": 127,
     "category_order": [
       "market",
       "security",
@@ -1374,21 +1374,6 @@
       "status": "approved",
       "added": "2026-12-06",
       "logo": "assets/logos/dropstab-vesting.png"
-    },
-    {
-      "id": "galxe",
-      "name": "Galxe",
-      "url": "https://www.galxe.com/",
-      "official_url": "https://www.galxe.com/",
-      "category": "airdrops",
-      "sub": "points-tracking",
-      "desc": "Quest platform projects use for campaigns and rewards.",
-      "desc_tr": "Projelerin kampanya ve ödül için kullandığı görev platformu.",
-      "access": "unknown",
-      "ref": false,
-      "status": "approved",
-      "added": "2026-12-06",
-      "logo": "assets/logos/galxe.png"
     },
     {
       "id": "layer3",
