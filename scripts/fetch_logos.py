@@ -544,7 +544,7 @@ def attach_logo_fields(data: dict) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--jobs", type=int, default=6)
-    parser.add_argument("--report", type=Path, default=Path("/workspace/sennin-terminal-logos-notes/fetch-report.json"))
+    parser.add_argument("--report", type=Path, default=None, help="Optional JSON report path.")
     args = parser.parse_args()
 
     data = json.loads(TOOLS_JSON.read_text(encoding="utf-8"))
@@ -598,9 +598,12 @@ def main() -> int:
         "fail_ids": fail_ids,
         "results": results,
     }
-    args.report.parent.mkdir(parents=True, exist_ok=True)
-    args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"logos: {len(ok_ids)} ok, {len(fail_ids)} fallback, report={args.report}")
+    if args.report:
+        args.report.parent.mkdir(parents=True, exist_ok=True)
+        args.report.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"logos: {len(ok_ids)} ok, {len(fail_ids)} fallback, report={args.report}")
+    else:
+        print(f"logos: {len(ok_ids)} ok, {len(fail_ids)} fallback")
     return 0
 
 
