@@ -160,6 +160,7 @@
       font-weight: 600;
     }
     .ticker-credits a:hover { color: var(--accent-hot); text-decoration: underline; }
+    .ticker-stale { color: var(--accent-hot); font-weight: 600; }
 
     .site-header {
       display: flex;
@@ -586,6 +587,7 @@
           tickerMcap: "Market cap",
           tickerFng: "Fear and Greed",
           tickerAsOf: "as of ",
+          tickerStale: "Stale",
           tickerCredits: "Data:"
         },
         tr: {
@@ -609,6 +611,7 @@
           tickerMcap: "Piyasa değeri",
           tickerFng: "Korku ve Açgözlülük",
           tickerAsOf: " itibarıyla",
+          tickerStale: "Eski veri",
           tickerCredits: "Veri:"
         }
       };
@@ -770,7 +773,9 @@
         var d = new Date(iso);
         if (isNaN(d.getTime())) return "";
         return new Intl.DateTimeFormat("en-GB", {
-          hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "UTC"
+          day: "numeric", month: "short",
+          hour: "2-digit", minute: "2-digit",
+          hour12: false, timeZone: "UTC"
         }).format(d);
       }
       function tickerItem(label, valueHtml) {
@@ -794,18 +799,27 @@
           return;
         }
         var i = txt();
-        var live = tickerState.livePrices && tickerState.liveFng;
+        var stale = !tickerState.livePrices;
         var parts = [];
         parts.push(tickerItem(i.tickerBtc, '<span class="ticker-num">' + escapeHtml(formatUsd(d.btc.usd)) + "</span>" + chgHtml(d.btc.change_24h)));
         parts.push(tickerItem(i.tickerEth, '<span class="ticker-num">' + escapeHtml(formatUsd(d.eth.usd)) + "</span>" + chgHtml(d.eth.change_24h)));
         parts.push(tickerItem(i.tickerMcap, '<span class="ticker-num">' + escapeHtml(formatMcap(d.market_cap.usd)) + "</span>" + chgHtml(d.market_cap.change_24h)));
         parts.push(tickerItem(i.tickerFng, '<span class="ticker-num">' + escapeHtml(String(d.fear_greed.value)) + '</span> <span class="ticker-num">' + escapeHtml(fngLabel(d.fear_greed.label)) + '</span>'));
-        if (!live && d.updated) {
-          var clock = formatAsOf(d.updated);
+        var clock = d.updated ? formatAsOf(d.updated) : "";
+        var asOf = "";
+        if (stale) {
           if (clock) {
-            var asOf = isTr() ? (clock + " UTC" + i.tickerAsOf) : (i.tickerAsOf + clock + " UTC");
-            parts.push('<span class="ticker-meta">' + escapeHtml(asOf) + "</span>");
+            asOf = isTr()
+              ? (i.tickerStale + ", " + clock + " UTC" + i.tickerAsOf)
+              : (i.tickerStale + ", " + i.tickerAsOf + clock + " UTC");
+          } else {
+            asOf = i.tickerStale;
           }
+        } else if (clock) {
+          asOf = isTr() ? (clock + " UTC" + i.tickerAsOf) : (i.tickerAsOf + clock + " UTC");
+        }
+        if (asOf) {
+          parts.push('<span class="ticker-meta' + (stale ? " ticker-stale" : "") + '">' + escapeHtml(asOf) + "</span>");
         }
         parts.push(
           '<span class="ticker-meta ticker-credits">' + escapeHtml(i.tickerCredits) +
@@ -829,16 +843,18 @@
       function pricesFromCoinGecko(price, globalData) {
         var btc = price.bitcoin || {};
         var eth = price.ethereum || {};
-        var g = (globalData.data) || {};
-        return {
+        var out = {
           btc: { usd: Number(btc.usd), change_24h: Number(btc.usd_24h_change) },
           eth: { usd: Number(eth.usd), change_24h: Number(eth.usd_24h_change) },
-          market_cap: {
-            usd: Number((g.total_market_cap || {}).usd),
-            change_24h: Number(g.market_cap_change_percentage_24h_usd)
-          },
           updated: new Date().toISOString()
         };
+        var g = (globalData && globalData.data) || {};
+        var mcap = {
+          usd: Number((g.total_market_cap || {}).usd),
+          change_24h: Number(g.market_cap_change_percentage_24h_usd)
+        };
+        if (isFinite(mcap.usd) && isFinite(mcap.change_24h)) out.market_cap = mcap;
+        return out;
       }
       function fngFromAlt(json) {
         var row = (json.data && json.data[0]) || {};
@@ -848,15 +864,48 @@
         };
       }
       function fetchJson(url) {
-        return fetch(url, { cache: "no-store" }).then(function (res) {
+        var opts = { cache: "no-store" };
+        if (typeof AbortSignal !== "undefined" && AbortSignal.timeout) {
+          opts.signal = AbortSignal.timeout(8000);
+        }
+        return fetch(url, opts).then(function (res) {
           if (!res.ok) throw new Error("bad status");
           return res.json();
         });
       }
+      function pricePayloadValid(d) {
+        return !!(
+          d && d.btc && d.eth &&
+          isFinite(Number(d.btc.usd)) && isFinite(Number(d.btc.change_24h)) &&
+          isFinite(Number(d.eth.usd)) && isFinite(Number(d.eth.change_24h))
+        );
+      }
       function fetchLivePrices() {
-        return Promise.all([fetchJson(TICKER_PRICE_URL), fetchJson(TICKER_GLOBAL_URL)]).then(function (pair) {
-          return pricesFromCoinGecko(pair[0], pair[1]);
+        return Promise.allSettled([fetchJson(TICKER_PRICE_URL), fetchJson(TICKER_GLOBAL_URL)]).then(function (results) {
+          var price = results[0].status === "fulfilled" ? results[0].value : null;
+          var globalData = results[1].status === "fulfilled" ? results[1].value : null;
+          if (!price) throw new Error(results[0].reason || "no prices");
+          var out = pricesFromCoinGecko(price, globalData);
+          if (!pricePayloadValid(out)) throw new Error("bad prices");
+          return out;
         });
+      }
+      function fetchLivePricesWithRetry() {
+        return fetchLivePrices().catch(function () {
+          return new Promise(function (resolve, reject) {
+            setTimeout(function () {
+              fetchLivePrices().then(resolve, reject);
+            }, 1500);
+          });
+        });
+      }
+      function pickFallback(fileData, localData) {
+        if (fileData && localData) {
+          var ft = Date.parse(fileData.updated || "") || 0;
+          var lt = Date.parse(localData.updated || "") || 0;
+          return lt > ft ? localData : fileData;
+        }
+        return fileData || localData || null;
       }
       function applyTickerData(d, flags) {
         if (!tickerValid(d)) return false;
@@ -876,27 +925,26 @@
           .then(function (file) {
             fileData = tickerValid(file) ? file : null;
             return Promise.allSettled([
-              fetchLivePrices(),
+              fetchLivePricesWithRetry(),
               fetchJson(TICKER_FNG_URL).then(fngFromAlt)
             ]);
           })
           .then(function (results) {
             var livePrices = results[0].status === "fulfilled" ? results[0].value : null;
             var liveFng = results[1].status === "fulfilled" ? results[1].value : null;
-            var d = null;
+            var fallback = pickFallback(fileData, localData);
+            var d = mergeTicker(null, fallback);
             var flags = { livePrices: false, liveFng: false };
-            if (livePrices && liveFng) {
-              d = mergeTicker(livePrices, liveFng);
+            if (livePrices) {
+              d = mergeTicker(d, livePrices);
               d.updated = livePrices.updated;
               flags.livePrices = true;
+            } else if (fallback && fallback.updated) {
+              d.updated = fallback.updated;
+            }
+            if (liveFng) {
+              d = mergeTicker(d, liveFng);
               flags.liveFng = true;
-            } else {
-              var fallback = fileData || localData;
-              d = mergeTicker(null, localData);
-              d = mergeTicker(d, fileData);
-              if (livePrices) { d = mergeTicker(d, livePrices); flags.livePrices = true; }
-              if (liveFng) { d = mergeTicker(d, liveFng); flags.liveFng = true; }
-              if (fallback && fallback.updated) d.updated = fallback.updated;
             }
             if (!applyTickerData(d, flags)) renderTicker();
           });
@@ -905,6 +953,7 @@
         return fetchLivePrices().then(function (livePrices) {
           if (!livePrices) return;
           var d = mergeTicker(tickerState.data, livePrices);
+          d.updated = livePrices.updated;
           applyTickerData(d, { livePrices: true, liveFng: tickerState.liveFng });
         }).catch(function () {
           if (tickerState.data) { tickerState.livePrices = false; renderTicker(); }
