@@ -63,6 +63,9 @@ def build(src: Path, include_bitcoin: bool = INCLUDE_BITCOIN_ORG, approve_all: b
         out = {k: t.get(k) for k in PUBLIC_TOOL_KEYS}
         if t.get("logo"):
             out["logo"] = t["logo"]
+        handle = (t.get("official_x") or t.get("x") or "").strip()
+        if handle:
+            out["x"] = handle
         if t.get("ref"):
             out["ref_kind"] = t.get("ref_kind") or "referral"
         else:

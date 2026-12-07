@@ -2,7 +2,7 @@
   "meta": {
     "title": "Sennin Terminal",
     "site": "https://terminal.sennin.me",
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-07",
     "schema_version": 2,
     "default_lang": "en",
     "count": 128,
@@ -320,7 +320,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coingecko.png"
+      "logo": "assets/logos/coingecko.png",
+      "x": "coingecko"
     },
     {
       "id": "coinmarketcap",
@@ -335,7 +336,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinmarketcap.png"
+      "logo": "assets/logos/coinmarketcap.png",
+      "x": "CoinMarketCap"
     },
     {
       "id": "tradingview",
@@ -350,7 +352,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/tradingview.png"
+      "logo": "assets/logos/tradingview.png",
+      "x": "tradingview"
     },
     {
       "id": "coinglass",
@@ -365,7 +368,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinglass.png"
+      "logo": "assets/logos/coinglass.png",
+      "x": "coinglass_com"
     },
     {
       "id": "coinglass-liquidations",
@@ -380,7 +384,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinglass.png"
+      "logo": "assets/logos/coinglass.png",
+      "x": "coinglass_com"
     },
     {
       "id": "velo",
@@ -395,7 +400,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/velo.png"
+      "logo": "assets/logos/velo.png",
+      "x": "velo_xyz"
     },
     {
       "id": "farside-investors",
@@ -410,7 +416,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/farside-investors.png"
+      "logo": "assets/logos/farside-investors.png",
+      "x": "FarsideUK"
     },
     {
       "id": "sosovalue",
@@ -425,7 +432,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/sosovalue.png"
+      "logo": "assets/logos/sosovalue.png",
+      "x": "SoSoValueCrypto"
     },
     {
       "id": "bitcoin-org-avoid-scams",
@@ -455,7 +463,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "immunefi",
@@ -470,7 +479,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/immunefi.png"
+      "logo": "assets/logos/immunefi.png",
+      "x": "immunefi"
     },
     {
       "id": "rekt-news",
@@ -485,7 +495,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rekt-news.png"
+      "logo": "assets/logos/rekt-news.png",
+      "x": "RektHQ"
     },
     {
       "id": "scam-sniffer",
@@ -500,7 +511,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/scam-sniffer.png"
+      "logo": "assets/logos/scam-sniffer.png",
+      "x": "realScamSniffer"
     },
     {
       "id": "seal-911",
@@ -515,7 +527,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/seal-911.png"
+      "logo": "assets/logos/seal-911.png",
+      "x": "_SEAL_Org"
     },
     {
       "id": "slowmist-hacked",
@@ -530,7 +543,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/slowmist-hacked.png"
+      "logo": "assets/logos/slowmist-hacked.png",
+      "x": "SlowMist_Team"
     },
     {
       "id": "certik-skynet",
@@ -545,7 +559,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/certik-skynet.png"
+      "logo": "assets/logos/certik-skynet.png",
+      "x": "CertiK"
     },
     {
       "id": "goplus-token-security",
@@ -560,7 +575,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/goplus-token-security.png"
+      "logo": "assets/logos/goplus-token-security.png",
+      "x": "GoPlusSecurity"
     },
     {
       "id": "rugcheck",
@@ -575,7 +591,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rugcheck.png"
+      "logo": "assets/logos/rugcheck.png",
+      "x": "Rugcheckxyz"
     },
     {
       "id": "ethereum-org-security",
@@ -590,7 +607,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/ethereum-org.png"
+      "logo": "assets/logos/ethereum-org.png",
+      "x": "ethereum"
     },
     {
       "id": "etherscan-token-approval-checker",
@@ -605,7 +623,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/etherscan.png"
+      "logo": "assets/logos/etherscan.png",
+      "x": "etherscan"
     },
     {
       "id": "revoke-cash",
@@ -620,7 +639,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/revoke-cash.png"
+      "logo": "assets/logos/revoke-cash.png",
+      "x": "RevokeCash"
     },
     {
       "id": "coinmarketcap-token-unlocks",
@@ -635,7 +655,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinmarketcap.png"
+      "logo": "assets/logos/coinmarketcap.png",
+      "x": "CoinMarketCap"
     },
     {
       "id": "cryptorank-token-unlocks",
@@ -650,7 +671,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cryptorank.png"
+      "logo": "assets/logos/cryptorank.png",
+      "x": "CryptoRank_io"
     },
     {
       "id": "defillama-calendar",
@@ -665,7 +687,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "defillama-unlocks",
@@ -680,7 +703,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "dropstab-vesting",
@@ -695,7 +719,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/dropstab-vesting.png"
+      "logo": "assets/logos/dropstab-vesting.png",
+      "x": "Dropstab_com"
     },
     {
       "id": "tokenomist",
@@ -710,7 +735,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/tokenomist.png"
+      "logo": "assets/logos/tokenomist.png",
+      "x": "Tokenomist_ai"
     },
     {
       "id": "coinmarketcal",
@@ -725,7 +751,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinmarketcal.png"
+      "logo": "assets/logos/coinmarketcal.png",
+      "x": "CoinMarketCal"
     },
     {
       "id": "defillama-treasuries",
@@ -740,7 +767,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "token-terminal",
@@ -755,7 +783,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/token-terminal.png"
+      "logo": "assets/logos/token-terminal.png",
+      "x": "tokenterminal"
     },
     {
       "id": "cryptorank",
@@ -770,7 +799,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cryptorank.png"
+      "logo": "assets/logos/cryptorank.png",
+      "x": "CryptoRank_io"
     },
     {
       "id": "defillama-raises",
@@ -785,7 +815,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "ico-drops",
@@ -800,7 +831,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/ico-drops.png"
+      "logo": "assets/logos/ico-drops.png",
+      "x": "ICODrops"
     },
     {
       "id": "rootdata",
@@ -815,7 +847,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rootdata.png"
+      "logo": "assets/logos/rootdata.png",
+      "x": "RootDataCrypto"
     },
     {
       "id": "coinlist",
@@ -830,7 +863,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinlist.png"
+      "logo": "assets/logos/coinlist.png",
+      "x": "CoinList"
     },
     {
       "id": "legion",
@@ -845,7 +879,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/legion.png"
+      "logo": "assets/logos/legion.png",
+      "x": "legiondotcc"
     },
     {
       "id": "coin360",
@@ -860,7 +895,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coin360.png"
+      "logo": "assets/logos/coin360.png",
+      "x": "coin360com"
     },
     {
       "id": "coinalyze",
@@ -875,7 +911,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinalyze.png"
+      "logo": "assets/logos/coinalyze.png",
+      "x": "coinalyzetool"
     },
     {
       "id": "coinglass-funding-rates",
@@ -890,7 +927,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinglass.png"
+      "logo": "assets/logos/coinglass.png",
+      "x": "coinglass_com"
     },
     {
       "id": "coinglass-liquidation-heatmap",
@@ -905,7 +943,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinglass.png"
+      "logo": "assets/logos/coinglass.png",
+      "x": "coinglass_com"
     },
     {
       "id": "hyblock-capital",
@@ -920,7 +959,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/hyblock-capital.png"
+      "logo": "assets/logos/hyblock-capital.png",
+      "x": "hyblockcapital"
     },
     {
       "id": "laevitas",
@@ -935,7 +975,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/laevitas.png"
+      "logo": "assets/logos/laevitas.png",
+      "x": "laevitas1"
     },
     {
       "id": "tradingview-crypto-heatmap",
@@ -950,7 +991,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/tradingview.png"
+      "logo": "assets/logos/tradingview.png",
+      "x": "tradingview"
     },
     {
       "id": "tradingview-crypto-screener",
@@ -965,7 +1007,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/tradingview.png"
+      "logo": "assets/logos/tradingview.png",
+      "x": "tradingview"
     },
     {
       "id": "lookonchain",
@@ -980,7 +1023,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/lookonchain.png"
+      "logo": "assets/logos/lookonchain.png",
+      "x": "lookonchain"
     },
     {
       "id": "whale-alert",
@@ -995,7 +1039,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/whale-alert.png"
+      "logo": "assets/logos/whale-alert.png",
+      "x": "whale_alert"
     },
     {
       "id": "arkham",
@@ -1010,7 +1055,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/arkham.png"
+      "logo": "assets/logos/arkham.png",
+      "x": "arkham"
     },
     {
       "id": "bubblemaps",
@@ -1025,7 +1071,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/bubblemaps.png"
+      "logo": "assets/logos/bubblemaps.png",
+      "x": "bubblemaps"
     },
     {
       "id": "debank",
@@ -1040,7 +1087,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/debank.png"
+      "logo": "assets/logos/debank.png",
+      "x": "DeBankDeFi"
     },
     {
       "id": "nansen",
@@ -1055,7 +1103,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/nansen.png"
+      "logo": "assets/logos/nansen.png",
+      "x": "nansen_ai"
     },
     {
       "id": "artemis",
@@ -1070,7 +1119,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/artemis.png"
+      "logo": "assets/logos/artemis.png",
+      "x": "artemis"
     },
     {
       "id": "cryptoquant",
@@ -1085,7 +1135,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cryptoquant.png"
+      "logo": "assets/logos/cryptoquant.png",
+      "x": "cryptoquant_com"
     },
     {
       "id": "dune",
@@ -1100,7 +1151,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/dune.png"
+      "logo": "assets/logos/dune.png",
+      "x": "Dune"
     },
     {
       "id": "glassnode-studio",
@@ -1115,7 +1167,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/glassnode-studio.png"
+      "logo": "assets/logos/glassnode-studio.png",
+      "x": "glassnode"
     },
     {
       "id": "hyperscreener-asxn",
@@ -1130,7 +1183,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/hyperscreener-asxn.png"
+      "logo": "assets/logos/hyperscreener-asxn.png",
+      "x": "asxn_r"
     },
     {
       "id": "basescan",
@@ -1145,7 +1199,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/basescan.png"
+      "logo": "assets/logos/basescan.png",
+      "x": "etherscan"
     },
     {
       "id": "etherscan",
@@ -1160,7 +1215,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/etherscan.png"
+      "logo": "assets/logos/etherscan.png",
+      "x": "etherscan"
     },
     {
       "id": "solscan",
@@ -1175,7 +1231,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/solscan.png"
+      "logo": "assets/logos/solscan.png",
+      "x": "solscanofficial"
     },
     {
       "id": "tronscan",
@@ -1190,7 +1247,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/tronscan.png"
+      "logo": "assets/logos/tronscan.png",
+      "x": "TRONSCAN_ORG"
     },
     {
       "id": "birdeye",
@@ -1205,7 +1263,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/birdeye.png"
+      "logo": "assets/logos/birdeye.png",
+      "x": "birdeye_so"
     },
     {
       "id": "coingecko-meme-category",
@@ -1220,7 +1279,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coingecko.png"
+      "logo": "assets/logos/coingecko.png",
+      "x": "coingecko"
     },
     {
       "id": "coingecko-new-cryptocurrencies",
@@ -1235,7 +1295,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coingecko.png"
+      "logo": "assets/logos/coingecko.png",
+      "x": "coingecko"
     },
     {
       "id": "coinmarketcap-memes",
@@ -1250,7 +1311,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinmarketcap.png"
+      "logo": "assets/logos/coinmarketcap.png",
+      "x": "CoinMarketCap"
     },
     {
       "id": "fomo",
@@ -1266,7 +1328,8 @@
       "status": "approved",
       "added": "2026-12-06",
       "ref_kind": "referral",
-      "logo": "assets/logos/fomo.png"
+      "logo": "assets/logos/fomo.png",
+      "x": "fomo"
     },
     {
       "id": "four-meme",
@@ -1281,7 +1344,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/four-meme.png"
+      "logo": "assets/logos/four-meme.png",
+      "x": "fourdotmemezh"
     },
     {
       "id": "geckoterminal-new-pools",
@@ -1296,7 +1360,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/geckoterminal.png"
+      "logo": "assets/logos/geckoterminal.png",
+      "x": "GeckoTerminal"
     },
     {
       "id": "gmgn",
@@ -1312,7 +1377,8 @@
       "status": "approved",
       "added": "2026-12-06",
       "ref_kind": "referral",
-      "logo": "assets/logos/gmgn.png"
+      "logo": "assets/logos/gmgn.png",
+      "x": "gmgnai"
     },
     {
       "id": "pump-fun",
@@ -1328,7 +1394,8 @@
       "status": "approved",
       "added": "2026-12-06",
       "ref_kind": "referral",
-      "logo": "assets/logos/pump-fun.png"
+      "logo": "assets/logos/pump-fun.png",
+      "x": "Pumpfun"
     },
     {
       "id": "cryptorank-drophunting",
@@ -1343,7 +1410,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cryptorank.png"
+      "logo": "assets/logos/cryptorank.png",
+      "x": "CryptoRank_io"
     },
     {
       "id": "defillama-airdrops",
@@ -1358,7 +1426,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "dropstab-activities",
@@ -1373,7 +1442,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/dropstab-vesting.png"
+      "logo": "assets/logos/dropstab-vesting.png",
+      "x": "Dropstab_com"
     },
     {
       "id": "layer3",
@@ -1388,7 +1458,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/layer3.png"
+      "logo": "assets/logos/layer3.png",
+      "x": "layer3xyz"
     },
     {
       "id": "zealy",
@@ -1403,7 +1474,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/zealy.png"
+      "logo": "assets/logos/zealy.png",
+      "x": "zealy_io"
     },
     {
       "id": "defillama",
@@ -1418,7 +1490,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "defillama-fees",
@@ -1433,7 +1506,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "defillama-yields",
@@ -1448,7 +1522,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "dextools",
@@ -1463,7 +1538,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/dextools.png"
+      "logo": "assets/logos/dextools.png",
+      "x": "DEXToolsApp"
     },
     {
       "id": "geckoterminal",
@@ -1478,7 +1554,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/geckoterminal.png"
+      "logo": "assets/logos/geckoterminal.png",
+      "x": "GeckoTerminal"
     },
     {
       "id": "defillama-stablecoins",
@@ -1493,7 +1570,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "chainlist",
@@ -1508,7 +1586,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/chainlist.png"
+      "logo": "assets/logos/chainlist.png",
+      "x": "DefiLlama"
     },
     {
       "id": "defillama-bridges",
@@ -1523,7 +1602,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "ethbeat",
@@ -1538,7 +1618,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/ethbeat.png"
+      "logo": "assets/logos/ethbeat.png",
+      "x": "ethbeat_org"
     },
     {
       "id": "growthepie",
@@ -1553,7 +1634,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/growthepie.png"
+      "logo": "assets/logos/growthepie.png",
+      "x": "growthepie_eth"
     },
     {
       "id": "etherscan-gas-tracker",
@@ -1568,7 +1650,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/etherscan.png"
+      "logo": "assets/logos/etherscan.png",
+      "x": "etherscan"
     },
     {
       "id": "cookie-pro",
@@ -1583,7 +1666,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cookie-pro.png"
+      "logo": "assets/logos/cookie-pro.png",
+      "x": "cookiedotfun"
     },
     {
       "id": "creator-wire",
@@ -1598,7 +1682,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/creator-wire.png"
+      "logo": "assets/logos/creator-wire.png",
+      "x": "creator_wire"
     },
     {
       "id": "ethos",
@@ -1613,7 +1698,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/ethos.png"
+      "logo": "assets/logos/ethos.png",
+      "x": "ethos_network"
     },
     {
       "id": "frontrun",
@@ -1628,7 +1714,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-07",
-      "logo": "assets/logos/frontrun.png"
+      "logo": "assets/logos/frontrun.png",
+      "x": "frontrunpro"
     },
     {
       "id": "futurepost",
@@ -1643,7 +1730,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/futurepost.png"
+      "logo": "assets/logos/futurepost.png",
+      "x": "futurepost"
     },
     {
       "id": "kaito",
@@ -1659,7 +1747,8 @@
       "status": "approved",
       "added": "2026-12-06",
       "ref_kind": "invite",
-      "logo": "assets/logos/kaito.png"
+      "logo": "assets/logos/kaito.png",
+      "x": "KaitoAI"
     },
     {
       "id": "lunarcrush",
@@ -1674,7 +1763,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/lunarcrush.png"
+      "logo": "assets/logos/lunarcrush.png",
+      "x": "LunarCrush"
     },
     {
       "id": "sorsa",
@@ -1689,7 +1779,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/sorsa.png"
+      "logo": "assets/logos/sorsa.png",
+      "x": "SorsaApp"
     },
     {
       "id": "binance-research",
@@ -1704,7 +1795,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/binance-research.png"
+      "logo": "assets/logos/binance-research.png",
+      "x": "BinanceResearch"
     },
     {
       "id": "blockworks-intel",
@@ -1719,7 +1811,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/blockworks-intel.png"
+      "logo": "assets/logos/blockworks-intel.png",
+      "x": "Blockworks"
     },
     {
       "id": "coinbase-institutional",
@@ -1734,7 +1827,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinbase-institutional.png"
+      "logo": "assets/logos/coinbase-institutional.png",
+      "x": "CoinbaseInsto"
     },
     {
       "id": "delphi-digital",
@@ -1749,7 +1843,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/delphi-digital.png"
+      "logo": "assets/logos/delphi-digital.png",
+      "x": "Delphi_Digital"
     },
     {
       "id": "fidelity-digital-assets",
@@ -1764,7 +1859,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/fidelity-digital-assets.png"
+      "logo": "assets/logos/fidelity-digital-assets.png",
+      "x": "DigitalAssets"
     },
     {
       "id": "galaxy-research",
@@ -1779,7 +1875,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/galaxy-research.png"
+      "logo": "assets/logos/galaxy-research.png",
+      "x": "galaxyhq"
     },
     {
       "id": "bankless",
@@ -1794,7 +1891,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/bankless.png"
+      "logo": "assets/logos/bankless.png",
+      "x": "Bankless"
     },
     {
       "id": "coindesk",
@@ -1809,7 +1907,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coindesk.png"
+      "logo": "assets/logos/coindesk.png",
+      "x": "CoinDesk"
     },
     {
       "id": "cointelegraph",
@@ -1824,7 +1923,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cointelegraph.png"
+      "logo": "assets/logos/cointelegraph.png",
+      "x": "Cointelegraph"
     },
     {
       "id": "decrypt",
@@ -1839,7 +1939,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/decrypt.png"
+      "logo": "assets/logos/decrypt.png",
+      "x": "DecryptMedia"
     },
     {
       "id": "the-block",
@@ -1854,7 +1955,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/the-block.png"
+      "logo": "assets/logos/the-block.png",
+      "x": "TheBlockCo"
     },
     {
       "id": "the-defiant",
@@ -1869,7 +1971,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/the-defiant.png"
+      "logo": "assets/logos/the-defiant.png",
+      "x": "DefiantNews"
     },
     {
       "id": "wu-blockchain",
@@ -1884,7 +1987,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/wu-blockchain.png"
+      "logo": "assets/logos/wu-blockchain.png",
+      "x": "WuBlockchain"
     },
     {
       "id": "sec-crypto-task-force",
@@ -1899,7 +2003,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/sec-crypto-task-force.png"
+      "logo": "assets/logos/sec-crypto-task-force.png",
+      "x": "SECGov"
     },
     {
       "id": "electric-capital-developer-report",
@@ -1914,7 +2019,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/electric-capital-developer-report.png"
+      "logo": "assets/logos/electric-capital-developer-report.png",
+      "x": "ElectricCapital"
     },
     {
       "id": "cactus",
@@ -1929,7 +2035,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/cactus.png"
+      "logo": "assets/logos/cactus.png",
+      "x": "CactusHQxyz"
     },
     {
       "id": "snapshot",
@@ -1944,7 +2051,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/snapshot.png"
+      "logo": "assets/logos/snapshot.png",
+      "x": "SnapshotLabs"
     },
     {
       "id": "artemis-rwa",
@@ -1959,7 +2067,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/artemis.png"
+      "logo": "assets/logos/artemis.png",
+      "x": "artemis"
     },
     {
       "id": "coingecko-rwa-category",
@@ -1974,7 +2083,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coingecko.png"
+      "logo": "assets/logos/coingecko.png",
+      "x": "coingecko"
     },
     {
       "id": "coinmarketcap-tokenized-assets",
@@ -1989,7 +2099,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coinmarketcap.png"
+      "logo": "assets/logos/coinmarketcap.png",
+      "x": "CoinMarketCap"
     },
     {
       "id": "defillama-rwa",
@@ -2004,7 +2115,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/defillama.png"
+      "logo": "assets/logos/defillama.png",
+      "x": "DefiLlama"
     },
     {
       "id": "rwa-xyz",
@@ -2019,7 +2131,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rwa-xyz.png"
+      "logo": "assets/logos/rwa-xyz.png",
+      "x": "RWA_xyz"
     },
     {
       "id": "rwa-xyz-credit",
@@ -2034,7 +2147,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rwa-xyz.png"
+      "logo": "assets/logos/rwa-xyz.png",
+      "x": "RWA_xyz"
     },
     {
       "id": "rwa-xyz-stocks",
@@ -2049,7 +2163,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rwa-xyz.png"
+      "logo": "assets/logos/rwa-xyz.png",
+      "x": "RWA_xyz"
     },
     {
       "id": "rwa-xyz-treasuries",
@@ -2064,7 +2179,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rwa-xyz.png"
+      "logo": "assets/logos/rwa-xyz.png",
+      "x": "RWA_xyz"
     },
     {
       "id": "token-terminal-tokenized-assets",
@@ -2079,7 +2195,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/token-terminal.png"
+      "logo": "assets/logos/token-terminal.png",
+      "x": "tokenterminal"
     },
     {
       "id": "magic-eden",
@@ -2094,7 +2211,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/magic-eden.png"
+      "logo": "assets/logos/magic-eden.png",
+      "x": "MagicEden"
     },
     {
       "id": "nft-price-floor",
@@ -2109,7 +2227,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/nft-price-floor.png"
+      "logo": "assets/logos/nft-price-floor.png",
+      "x": "nftpricefloor"
     },
     {
       "id": "opensea",
@@ -2125,7 +2244,8 @@
       "status": "approved",
       "added": "2026-12-06",
       "ref_kind": "referral",
-      "logo": "assets/logos/opensea.png"
+      "logo": "assets/logos/opensea.png",
+      "x": "opensea"
     },
     {
       "id": "bitbo",
@@ -2140,7 +2260,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/bitbo.png"
+      "logo": "assets/logos/bitbo.png",
+      "x": "BitboBTC"
     },
     {
       "id": "clark-moody-bitcoin-dashboard",
@@ -2155,7 +2276,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/clark-moody-bitcoin-dashboard.png"
+      "logo": "assets/logos/clark-moody-bitcoin-dashboard.png",
+      "x": "clarkmoody"
     },
     {
       "id": "mempool-space",
@@ -2170,7 +2292,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/mempool-space.png"
+      "logo": "assets/logos/mempool-space.png",
+      "x": "mempool"
     },
     {
       "id": "rotki",
@@ -2185,7 +2308,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/rotki.png"
+      "logo": "assets/logos/rotki.png",
+      "x": "rotkiapp"
     },
     {
       "id": "bitcoin-org",
@@ -2215,7 +2339,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/coingecko.png"
+      "logo": "assets/logos/coingecko.png",
+      "x": "coingecko"
     },
     {
       "id": "ethereum-org",
@@ -2230,7 +2355,8 @@
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
-      "logo": "assets/logos/ethereum-org.png"
+      "logo": "assets/logos/ethereum-org.png",
+      "x": "ethereum"
     }
   ]
 }
