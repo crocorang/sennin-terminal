@@ -1626,7 +1626,7 @@
       "desc_tr": "Cüzdan etiketleri ve X bilgileri ekleyen bir Chrome eklentisi. Axiom, GMGN ve Dexscreener gibi terminallerde zincir üstü al-sat cüzdanı da sunar.",
       "access": "freemium",
       "ref": false,
-      "status": "draft",
+      "status": "approved",
       "added": "2026-12-07",
       "logo": "assets/logos/frontrun.png"
     },
