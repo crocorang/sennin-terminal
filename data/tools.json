@@ -2,10 +2,10 @@
   "meta": {
     "title": "Sennin Terminal",
     "site": "https://terminal.sennin.me",
-    "checked_at": "2026-12-07",
+    "checked_at": "2026-12-08",
     "schema_version": 2,
     "default_lang": "en",
-    "count": 128,
+    "count": 135,
     "category_order": [
       "market",
       "security",
@@ -27,12 +27,6 @@
         "sub": "sentiment",
         "name": "Sentiment",
         "name_tr": "Duyarlılık"
-      },
-      {
-        "category": "airdrops",
-        "sub": "eligibility-checkers",
-        "name": "Eligibility checkers",
-        "name_tr": "Hak kontrolü"
       },
       {
         "category": "other",
@@ -883,6 +877,22 @@
       "x": "legiondotcc"
     },
     {
+      "id": "ico-analytics",
+      "name": "ICO Analytics",
+      "url": "https://icoanalytics.org/",
+      "official_url": "https://icoanalytics.org/",
+      "category": "token-data",
+      "sub": "fundraising",
+      "desc": "Upcoming token generation events and token sales, recently launched tokens and recent private fundraising.",
+      "desc_tr": "Yaklaşan TGE'ler ve token satışları, yeni çıkan tokenler ve son özel fonlama turları.",
+      "access": "unknown",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/ico-analytics.png",
+      "x": "ICO_Analytics"
+    },
+    {
       "id": "coin360",
       "name": "Coin360",
       "url": "https://coin360.com/",
@@ -1251,6 +1261,22 @@
       "x": "TRONSCAN_ORG"
     },
     {
+      "id": "hypertracker",
+      "name": "HyperTracker",
+      "url": "https://app.coinmarketman.com/hypertracker",
+      "official_url": "https://hypertracker.io/",
+      "category": "whales-onchain",
+      "sub": "wallet-tracking",
+      "desc": "Hyperliquid wallet and whale tracker: positions, PnL, liquidation risk, leaderboards and whale alerts.",
+      "desc_tr": "Hyperliquid cüzdan ve balina takipçisi: pozisyonlar, PnL, likidasyon riski, liderlik tabloları ve balina uyarıları.",
+      "access": "freemium",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/hypertracker.png",
+      "x": "HyperTracker"
+    },
+    {
       "id": "birdeye",
       "name": "Birdeye",
       "url": "https://birdeye.so/",
@@ -1398,6 +1424,38 @@
       "x": "Pumpfun"
     },
     {
+      "id": "kolscan",
+      "name": "kolscan",
+      "url": "https://kolscan.io/",
+      "official_url": "https://kolscan.io/",
+      "category": "memecoins",
+      "sub": "",
+      "desc": "Real-time trades, token PnL and leaderboard of top memecoin traders and KOLs.",
+      "desc_tr": "En iyi memecoin trader'ları ve KOL'ların anlık işlemleri, token PnL'i ve liderlik tablosu.",
+      "access": "free",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/kolscan.png",
+      "x": "kolscan"
+    },
+    {
+      "id": "socialscan",
+      "name": "Socialscan",
+      "url": "https://socialscan.sh/",
+      "official_url": "https://socialscan.sh/",
+      "category": "memecoins",
+      "sub": "",
+      "desc": "Live traders, posts, tokens and leaderboards across social trading platforms such as fomo and pump.fun.",
+      "desc_tr": "fomo ve pump.fun gibi sosyal al-sat platformlarında canlı trader'lar, gönderiler, tokenler ve liderlik tabloları.",
+      "access": "unknown",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/socialscan.png",
+      "x": "fomoscansh"
+    },
+    {
       "id": "cryptorank-drophunting",
       "name": "CryptoRank Drophunting",
       "url": "https://cryptorank.io/drophunting",
@@ -1476,6 +1534,22 @@
       "added": "2026-12-06",
       "logo": "assets/logos/zealy.png",
       "x": "zealy_io"
+    },
+    {
+      "id": "drops",
+      "name": "Drops",
+      "url": "https://drops.bot/",
+      "official_url": "https://drops.bot/",
+      "category": "airdrops",
+      "sub": "eligibility-checkers",
+      "desc": "Paste a wallet address to see unclaimed airdrops, with no wallet connection.",
+      "desc_tr": "Cüzdan bağlamadan bir adres yapıştır, talep edilmemiş airdropları gör.",
+      "access": "freemium",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/drops.png",
+      "x": "DropsBot"
     },
     {
       "id": "defillama",
@@ -2246,6 +2320,38 @@
       "ref_kind": "referral",
       "logo": "assets/logos/opensea.png",
       "x": "opensea"
+    },
+    {
+      "id": "cryptoslam",
+      "name": "CryptoSlam",
+      "url": "https://www.cryptoslam.io/",
+      "official_url": "https://www.cryptoslam.io/",
+      "category": "nft",
+      "sub": "",
+      "desc": "NFT data aggregator with collection rankings by sales volume, top sales and blockchain rankings.",
+      "desc_tr": "Satış hacmine göre koleksiyon sıralamaları, en büyük satışlar ve ağ sıralamaları sunan NFT veri toplayıcı.",
+      "access": "unknown",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/cryptoslam.png",
+      "x": "cryptoslamio"
+    },
+    {
+      "id": "nftscan",
+      "name": "NFTScan",
+      "url": "https://nftscan.com/",
+      "official_url": "https://nftscan.com/",
+      "category": "nft",
+      "sub": "",
+      "desc": "Multi-chain NFT explorer with collection rankings, marketplace data and NFT portfolio view.",
+      "desc_tr": "Koleksiyon sıralamaları, pazaryeri verileri ve NFT portföy görünümü sunan çok ağlı NFT gezgini.",
+      "access": "unknown",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-08",
+      "logo": "assets/logos/nftscan.png",
+      "x": "nftscan_com"
     },
     {
       "id": "bitbo",
