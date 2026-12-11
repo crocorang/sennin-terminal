@@ -1152,7 +1152,7 @@
                 '<span class="card-path">' + escapeHtml(path) + "</span>" +
                 '<div class="card-links">' +
                   xHtml +
-                  '<a class="visit" href="' + escapeHtml(href) + '" target="_blank" rel="' + rel + '">' + escapeHtml(txt().visit) + "</a>" +
+                  '<a class="visit" href="' + escapeHtml(href) + '" target="_blank" rel="' + rel + '" aria-label="' + escapeHtml(txt().visit + ": " + t.name) + '">' + escapeHtml(txt().visit) + "</a>" +
                 "</div>" +
               "</div>" +
             "</article>"
