@@ -1,6 +1,6 @@
 # Sennin Terminal
 
-A public crypto directory at [terminal.sennin.me](https://terminal.sennin.me/). Suggested GitHub repo name: `sennin-terminal`.
+A public crypto directory at [terminal.sennin.me](https://terminal.sennin.me/).
 
 The page is one static file plus a JSON list. There is no framework, no analytics, and no third-party script. Live market figures in the ticker come from the visitor's browser calling CoinGecko and alternative.me, with a saved JSON fallback.
 
@@ -47,7 +47,7 @@ Rules:
 
 To make an entry public, set `"status": "approved"` after you have reviewed it.
 
-The public list can be rebuilt from the v2 research source with `python3 scripts/build_public_tools.py`. One-line switch in that script: `INCLUDE_BITCOIN_ORG` (set to false to drop Bitcoin.org and Bitcoin.org Avoid Scams). Use `--approve-all` only for the public launch list.
+`scripts/build_public_tools.py` builds the public list from a v2 research file. That file is not in this repo (the default path is `../tools-research/draft-list-2026-12-06.v2.json`, next to the repo folder), so without it the script stops with `FileNotFoundError`; pass `--src` to point at your own copy. Day to day, edit `data/tools.json` by hand. One-line switch in that script: `INCLUDE_BITCOIN_ORG` (set to false to drop Bitcoin.org and Bitcoin.org Avoid Scams). Use `--approve-all` only for the public launch list.
 
 ## Fork and use your own domain
 
@@ -68,4 +68,4 @@ The page uses local subset woff2 files of [Inter](https://github.com/rsms/inter)
 
 ## License
 
-MIT. The copyright holder line in `LICENSE` uses the placeholder name Sennin and should be confirmed before a public release.
+MIT, see `LICENSE`.
