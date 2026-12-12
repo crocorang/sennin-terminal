@@ -1,0 +1,204 @@
+# Sennin Terminal
+
+> A crypto directory of 135 sites for prices, security, token data, charts, on-chain research and more, in 13 categories. Built and kept up by Sennin. List last checked 2026-12-08.
+
+- Site: https://terminal.sennin.me/
+- Creator: Sennin, X @huseyin1tekin (https://x.com/huseyin1tekin), https://sennin.me
+- Newsletter: CT Recap, https://ctrecap.substack.com
+- Source code: https://github.com/crocorang/sennin-terminal (MIT)
+- Changelog: https://terminal.sennin.me/changelog/
+- Sitemap: https://terminal.sennin.me/sitemap.xml
+
+Some entries are invite or referral links. They are labelled on the site and below.
+
+## Categories
+
+- [Market](https://terminal.sennin.me/category/market/): 8 sites (Prices, Charts, Derivatives, ETF flows)
+- [Security](https://terminal.sennin.me/category/security/): 13 sites (Hacks database, Contract and rug checks, Approval revoke)
+- [Token data](https://terminal.sennin.me/category/token-data/): 16 sites (Unlocks, Events calendar, Tokenomics, Fundraising, Launchpad)
+- [Charts & analysis](https://terminal.sennin.me/category/charts-analysis/): 8 sites
+- [Whales & on-chain](https://terminal.sennin.me/category/whales-onchain/): 16 sites (Whale alerts, Wallet tracking, On-chain analytics, Explorers)
+- [Memecoins](https://terminal.sennin.me/category/memecoins/): 11 sites
+- [Airdrops](https://terminal.sennin.me/category/airdrops/): 6 sites (Points tracking, Eligibility checkers)
+- [DeFi](https://terminal.sennin.me/category/defi/): 11 sites (TVL and yields, DEX screeners, Stablecoins, L2 and bridges, Gas)
+- [Social & mindshare](https://terminal.sennin.me/category/social-mindshare/): 8 sites
+- [Research & news](https://terminal.sennin.me/category/research-news/): 17 sites (Reports, News, Regulation, Dev activity, Governance)
+- [RWA](https://terminal.sennin.me/category/rwa/): 9 sites
+- [NFTs](https://terminal.sennin.me/category/nft/): 5 sites
+- [Other](https://terminal.sennin.me/category/other/): 7 sites (Bitcoin, Tax and portfolio, Education)
+
+## Tool directory
+
+### Market
+
+- [CoinGecko](https://terminal.sennin.me/tool/coingecko/): Coin prices, market caps and supply data. (Freemium) Official site: https://www.coingecko.com/
+- [CoinMarketCap](https://terminal.sennin.me/tool/coinmarketcap/): Coin prices, market caps and rankings. (Freemium) Official site: https://coinmarketcap.com/
+- [TradingView](https://terminal.sennin.me/tool/tradingview/): Charts with indicators for crypto and other markets. (Freemium) Official site: https://www.tradingview.com/
+- [CoinGlass](https://terminal.sennin.me/tool/coinglass/): Open interest, funding and liquidation data. (Freemium) Official site: https://www.coinglass.com/
+- [CoinGlass Liquidations](https://terminal.sennin.me/tool/coinglass-liquidations/): Recent liquidations across exchanges. (Freemium) Official site: https://www.coinglass.com/liquidations
+- [Velo](https://terminal.sennin.me/tool/velo/): Derivatives and market data charts. Official site: https://velo.xyz/
+- [Farside Investors](https://terminal.sennin.me/tool/farside-investors/): Daily Bitcoin and Ether ETF flow tables. Official site: https://farside.co.uk/
+- [SoSoValue](https://terminal.sennin.me/tool/sosovalue/): ETF flow dashboards and crypto market data. Official site: https://sosovalue.com/
+
+### Security
+
+- [Bitcoin.org Avoid Scams](https://terminal.sennin.me/tool/bitcoin-org-avoid-scams/): Common Bitcoin scams and how to avoid them. (Free) Official site: https://bitcoin.org/en/scams
+- [DefiLlama Hacks](https://terminal.sennin.me/tool/defillama-hacks/): Database of crypto hacks with amounts and dates. (Freemium) Official site: https://defillama.com/hacks
+- [Immunefi](https://terminal.sennin.me/tool/immunefi/): Bug bounty platform for crypto projects. Official site: https://immunefi.com/
+- [Rekt News](https://terminal.sennin.me/tool/rekt-news/): Hack post-mortems and a loss leaderboard. Official site: https://rekt.news/
+- [Scam Sniffer](https://terminal.sennin.me/tool/scam-sniffer/): Phishing and wallet drainer research and alerts. (Freemium) Official site: https://www.scamsniffer.io/
+- [SEAL 911](https://terminal.sennin.me/tool/seal-911/): Emergency help line run by Security Alliance for active hacks. (Free) Official site: https://securityalliance.org/our-work/seal-911
+- [SlowMist Hacked](https://terminal.sennin.me/tool/slowmist-hacked/): Archive of crypto security incidents. Official site: https://hacked.slowmist.io/
+- [CertiK Skynet](https://terminal.sennin.me/tool/certik-skynet/): Project security scores. A score is not a green light. Official site: https://skynet.certik.com/
+- [GoPlus Token Security](https://terminal.sennin.me/tool/goplus-token-security/): Automated risk checks for a token contract. Official site: https://console.gopluslabs.io/token-security
+- [RugCheck](https://terminal.sennin.me/tool/rugcheck/): Risk report for Solana tokens. Official site: https://rugcheck.xyz/
+- [ethereum.org Security](https://terminal.sennin.me/tool/ethereum-org-security/): Official guide to staying safe and avoiding scams. (Free) Official site: https://ethereum.org/security/
+- [Etherscan Token Approval Checker](https://terminal.sennin.me/tool/etherscan-token-approval-checker/): Check and revoke token approvals on Ethereum. (Freemium) Official site: https://etherscan.io/tokenapprovalchecker
+- [Revoke.cash](https://terminal.sennin.me/tool/revoke-cash/): See and revoke token approvals you gave to apps. (Freemium) Official site: https://revoke.cash/
+
+### Token data
+
+- [CoinMarketCap Token Unlocks](https://terminal.sennin.me/tool/coinmarketcap-token-unlocks/): Upcoming token unlocks list. (Freemium) Official site: https://coinmarketcap.com/token-unlocks/
+- [CryptoRank Token Unlocks](https://terminal.sennin.me/tool/cryptorank-token-unlocks/): Calendar of upcoming token unlocks. Official site: https://cryptorank.io/token-unlock
+- [DefiLlama Calendar](https://terminal.sennin.me/tool/defillama-calendar/): Calendar of unlocks, events and macro dates. (Freemium) Official site: https://defillama.com/calendar
+- [DefiLlama Unlocks](https://terminal.sennin.me/tool/defillama-unlocks/): Token unlock and vesting calendar. (Freemium) Official site: https://defillama.com/unlocks
+- [DropsTab Vesting](https://terminal.sennin.me/tool/dropstab-vesting/): Token unlock and vesting schedules. Official site: https://dropstab.com/vesting
+- [Tokenomist](https://terminal.sennin.me/tool/tokenomist/): Unlock dates, allocations and vesting charts. Formerly Token Unlocks. (Freemium) Official site: https://tokenomist.ai/
+- [CoinMarketCal](https://terminal.sennin.me/tool/coinmarketcal/): Calendar of crypto project events. (Freemium) Official site: https://coinmarketcal.com/
+- [DefiLlama Treasuries](https://terminal.sennin.me/tool/defillama-treasuries/): Treasury holdings of crypto protocols. (Freemium) Official site: https://defillama.com/treasuries
+- [Token Terminal](https://terminal.sennin.me/tool/token-terminal/): Fees, revenue and other financial data for crypto projects. (Freemium) Official site: https://tokenterminal.com/
+- [CryptoRank](https://terminal.sennin.me/tool/cryptorank/): Fundraising, token sales, unlocks and fund portfolios. Official site: https://cryptorank.io/
+- [DefiLlama Raises](https://terminal.sennin.me/tool/defillama-raises/): Funding rounds with amount, date and investors. (Freemium) Official site: https://defillama.com/raises
+- [ICO Analytics](https://terminal.sennin.me/tool/ico-analytics/): Upcoming token generation events and token sales, recently launched tokens and recent private fundraising. Official site: https://icoanalytics.org/
+- [ICO Drops](https://terminal.sennin.me/tool/ico-drops/): Calendar of token sales and their terms. Official site: https://icodrops.com/
+- [RootData](https://terminal.sennin.me/tool/rootdata/): Project pages with team, funds and round history. Official site: https://www.rootdata.com/
+- [CoinList](https://terminal.sennin.me/tool/coinlist/): Launchpad for token sales and other onchain assets, where participation requires an account and KYC and eligibility varies by sale, often excluding the US and other restricted jurisdictions. Official site: https://coinlist.co/
+- [Legion](https://terminal.sennin.me/tool/legion/): Launchpad for curated token sales and ICOs. Allocation is based on a Legion Score. Official site: https://legion.cc/
+
+### Charts & analysis
+
+- [Coin360](https://terminal.sennin.me/tool/coin360/): Crypto market heatmap. Official site: https://coin360.com/
+- [Coinalyze](https://terminal.sennin.me/tool/coinalyze/): Futures data like funding, open interest and liquidations. Official site: https://coinalyze.net/
+- [CoinGlass Funding Rates](https://terminal.sennin.me/tool/coinglass-funding-rates/): Funding rates across exchanges. (Freemium) Official site: https://www.coinglass.com/FundingRate
+- [CoinGlass Liquidation Heatmap](https://terminal.sennin.me/tool/coinglass-liquidation-heatmap/): Heatmap of estimated liquidation levels. (Freemium) Official site: https://www.coinglass.com/LiquidationHeatMap
+- [Hyblock Capital](https://terminal.sennin.me/tool/hyblock-capital/): Liquidation levels and order book analytics. (Freemium) Official site: https://hyblockcapital.com/
+- [Laevitas](https://terminal.sennin.me/tool/laevitas/): Derivatives analytics: options, perps and prediction markets. Official site: https://www.laevitas.ch/
+- [TradingView Crypto Heatmap](https://terminal.sennin.me/tool/tradingview-crypto-heatmap/): Heatmap of crypto coins by size and daily change. Official site: https://www.tradingview.com/heatmap/crypto/
+- [TradingView Crypto Screener](https://terminal.sennin.me/tool/tradingview-crypto-screener/): Filter crypto coins by price, volume and indicators. Official site: https://www.tradingview.com/crypto-coins-screener/
+
+### Whales & on-chain
+
+- [Lookonchain](https://terminal.sennin.me/tool/lookonchain/): Smart money and whale moves feed. Official site: https://www.lookonchain.com/
+- [Whale Alert](https://terminal.sennin.me/tool/whale-alert/): Alerts for large crypto transfers. (Freemium) Official site: https://whale-alert.io/
+- [Arkham](https://terminal.sennin.me/tool/arkham/): Labeled wallets, entities and transfers. (Freemium) Official site: https://arkm.com/
+- [Bubblemaps](https://terminal.sennin.me/tool/bubblemaps/): Bubble maps of top holders and linked wallets. (Free) Official site: https://bubblemaps.io/
+- [DeBank](https://terminal.sennin.me/tool/debank/): Look up any EVM wallet's tokens and DeFi positions. Official site: https://debank.com/
+- [HyperTracker](https://terminal.sennin.me/tool/hypertracker/): Hyperliquid wallet and whale tracker: positions, PnL, liquidation risk, leaderboards and whale alerts. (Freemium) Official site: https://hypertracker.io/
+- [Nansen](https://terminal.sennin.me/tool/nansen/): Track labeled wallets and smart money movements. Official site: https://www.nansen.ai/
+- [Artemis](https://terminal.sennin.me/tool/artemis/): Chain and app metrics like users, fees and flows. (Freemium) Official site: https://www.artemis.ai/
+- [CryptoQuant](https://terminal.sennin.me/tool/cryptoquant/): Exchange flows, miner and stablecoin metrics. (Freemium) Official site: https://cryptoquant.com/
+- [Dune](https://terminal.sennin.me/tool/dune/): Community dashboards on blockchain data. (Freemium) Official site: https://dune.com/
+- [Glassnode Studio](https://terminal.sennin.me/tool/glassnode-studio/): Bitcoin and Ethereum on-chain metrics. Official site: https://studio.glassnode.com/
+- [Hyperscreener (ASXN)](https://terminal.sennin.me/tool/hyperscreener-asxn/): Hyperliquid analytics by ASXN: perps, spot, revenue, vaults and traders. The stats.hyperliquid.xyz address redirects here. Official site: https://hyperscreener.asxn.xyz/
+- [Basescan](https://terminal.sennin.me/tool/basescan/): Block explorer for Base. (Freemium) Official site: https://basescan.org/
+- [Etherscan](https://terminal.sennin.me/tool/etherscan/): Ethereum block explorer. (Freemium) Official site: https://etherscan.io/
+- [Solscan](https://terminal.sennin.me/tool/solscan/): Solana block explorer. (Freemium) Official site: https://solscan.io/
+- [Tronscan](https://terminal.sennin.me/tool/tronscan/): Block explorer for TRON. Official site: https://tronscan.org/
+
+### Memecoins
+
+- [Birdeye](https://terminal.sennin.me/tool/birdeye/): Token charts and trader data for Solana and other chains. The token tracker was renamed Birdeye Terminal (birdeyeterminal.com) on 29 Oct 2026, and the company account is @birdeye_data. (Freemium) Official site: https://birdeye.so/
+- [CoinGecko Meme Category](https://terminal.sennin.me/tool/coingecko-meme-category/): Ranked list of meme tokens by market cap. (Freemium) Official site: https://www.coingecko.com/en/categories/meme-token
+- [CoinGecko New Cryptocurrencies](https://terminal.sennin.me/tool/coingecko-new-cryptocurrencies/): Recently listed coins on CoinGecko. (Freemium) Official site: https://www.coingecko.com/en/new-cryptocurrencies
+- [CoinMarketCap Memes](https://terminal.sennin.me/tool/coinmarketcap-memes/): Meme coins ranked with prices and market caps. (Freemium) Official site: https://coinmarketcap.com/view/memes/
+- [fomo](https://terminal.sennin.me/tool/fomo/): Social crypto trading app: follow traders and trade memecoins on web and mobile. (Referral link) Official site: https://fomo.family/
+- [Four.meme](https://terminal.sennin.me/tool/four-meme/): Memecoin launchpad on BNB Chain to create and launch tokens. Official site: https://four.meme
+- [GeckoTerminal New Pools](https://terminal.sennin.me/tool/geckoterminal-new-pools/): Newly created DEX pools across chains. Official site: https://www.geckoterminal.com/explore/new-crypto-pools
+- [GMGN](https://terminal.sennin.me/tool/gmgn/): Memecoin discovery and wallet tracking. (Referral link) Official site: https://gmgn.ai/
+- [kolscan](https://terminal.sennin.me/tool/kolscan/): Real-time trades, token PnL and leaderboard of top memecoin traders and KOLs. (Free) Official site: https://kolscan.io/
+- [pump.fun](https://terminal.sennin.me/tool/pump-fun/): Solana memecoin launchpad and live coin list. (Referral link) Official site: https://pump.fun/
+- [Socialscan](https://terminal.sennin.me/tool/socialscan/): Live traders, posts, tokens and leaderboards across social trading platforms such as fomo and pump.fun. Official site: https://socialscan.sh/
+
+### Airdrops
+
+- [CryptoRank Drophunting](https://terminal.sennin.me/tool/cryptorank-drophunting/): Tracked airdrop campaigns with tasks and status. Official site: https://cryptorank.io/drophunting
+- [DefiLlama Airdrops](https://terminal.sennin.me/tool/defillama-airdrops/): List of protocols without a token that may airdrop later. (Freemium) Official site: https://defillama.com/airdrops
+- [DropsTab Activities](https://terminal.sennin.me/tool/dropstab-activities/): Ongoing airdrop and testnet activities by project. Official site: https://dropstab.com/activities
+- [Layer3](https://terminal.sennin.me/tool/layer3/): On-chain quests and campaigns from crypto projects. Official site: https://layer3.xyz/
+- [Zealy](https://terminal.sennin.me/tool/zealy/): Community quest boards run by projects. (Freemium) Official site: https://zealy.io/
+- [Drops](https://terminal.sennin.me/tool/drops/): Paste a wallet address to see unclaimed airdrops, with no wallet connection. (Freemium) Official site: https://drops.bot/
+
+### DeFi
+
+- [DefiLlama](https://terminal.sennin.me/tool/defillama/): TVL across DeFi protocols and chains. (Freemium) Official site: https://defillama.com/
+- [DefiLlama Fees](https://terminal.sennin.me/tool/defillama-fees/): Protocol fees and revenue. (Freemium) Official site: https://defillama.com/fees
+- [DefiLlama Yields](https://terminal.sennin.me/tool/defillama-yields/): Compare DeFi pool yields across protocols. (Freemium) Official site: https://defillama.com/yields
+- [DEXTools](https://terminal.sennin.me/tool/dextools/): DEX pair charts and token info. Official site: https://www.dextools.io/
+- [GeckoTerminal](https://terminal.sennin.me/tool/geckoterminal/): DEX pools and charts by CoinGecko. Official site: https://www.geckoterminal.com/
+- [DefiLlama Stablecoins](https://terminal.sennin.me/tool/defillama-stablecoins/): Stablecoin supply by coin and by chain. (Freemium) Official site: https://defillama.com/stablecoins
+- [Chainlist](https://terminal.sennin.me/tool/chainlist/): Free directory of EVM networks and public RPC endpoints that can add a network to a wallet in one click. (Free) Official site: https://chainlist.org/
+- [DefiLlama Bridges](https://terminal.sennin.me/tool/defillama-bridges/): Bridge volumes by bridge and chain. (Freemium) Official site: https://defillama.com/bridges
+- [ETHBEAT](https://terminal.sennin.me/tool/ethbeat/): Risk and security research on Ethereum projects and rollups. Formerly L2BEAT. (Free) Official site: https://ethbeat.org/
+- [growthepie](https://terminal.sennin.me/tool/growthepie/): Usage and fees for Ethereum and its layer 2s. (Free) Official site: https://www.growthepie.com/
+- [Etherscan Gas Tracker](https://terminal.sennin.me/tool/etherscan-gas-tracker/): Current Ethereum gas prices. (Freemium) Official site: https://etherscan.io/gastracker
+
+### Social & mindshare
+
+- [Cookie Pro](https://terminal.sennin.me/tool/cookie-pro/): AI charts built from your questions and data, with ChatGPT, Claude and MCP connections and 14+ API endpoints. Official site: https://pro.cookie.fun/
+- [Creator Wire](https://terminal.sennin.me/tool/creator-wire/): Creator campaign workspace for web3 teams, with Insights for X stats. Official site: https://creatorwire.xyz/
+- [Ethos](https://terminal.sennin.me/tool/ethos/): On-chain reputation and reviews for crypto accounts. Official site: https://www.ethos.network/
+- [Frontrun](https://terminal.sennin.me/tool/frontrun/): Chrome extension that adds wallet labels and X insights, plus an onchain trading wallet on terminals such as Axiom, GMGN and Dexscreener. (Freemium) Official site: https://www.frontrun.pro/
+- [Futurepost](https://terminal.sennin.me/tool/futurepost/): Crypto X smart score and audience stats for any account. (Freemium) Official site: https://futurepost.ai/
+- [Kaito](https://terminal.sennin.me/tool/kaito/): Mindshare leaderboards, smart follower data and Kaito Studio for creators. Yaps ended Jan 2026. (Invite link) Official site: https://kaito.ai/
+- [LunarCrush](https://terminal.sennin.me/tool/lunarcrush/): Social activity and sentiment data for coins. (Paid) Official site: https://lunarcrush.com/
+- [Sorsa](https://terminal.sennin.me/tool/sorsa/): Crypto X score based on who follows an account. Formerly TweetScout. (Freemium) Official site: https://sorsa.io/
+
+### Research & news
+
+- [Binance Research](https://terminal.sennin.me/tool/binance-research/): Sector and project reports from Binance. Official site: https://www.binance.com/en/research
+- [Blockworks Intel](https://terminal.sennin.me/tool/blockworks-intel/): Project and sector reports. Messari now redirects to Blockworks. (Freemium) Official site: https://blockworks.com/products/intel
+- [Coinbase Institutional](https://terminal.sennin.me/tool/coinbase-institutional/): Market notes and research from Coinbase. Official site: https://www.coinbase.com/institutional/research-insights/research
+- [Delphi Digital](https://terminal.sennin.me/tool/delphi-digital/): Long-form crypto research; public research since 30 Nov 2026, paid plans for extras. (Freemium) Official site: https://delphidigital.io/
+- [Fidelity Digital Assets](https://terminal.sennin.me/tool/fidelity-digital-assets/): Institutional research notes and education guides. Official site: https://www.fidelitydigitalassets.com/research-and-insights
+- [Galaxy Research](https://terminal.sennin.me/tool/galaxy-research/): Institutional research reports from Galaxy. Official site: https://www.galaxy.com/insights/research
+- [Bankless](https://terminal.sennin.me/tool/bankless/): Crypto news, analysis and a podcast. Official site: https://www.bankless.com/
+- [CoinDesk](https://terminal.sennin.me/tool/coindesk/): Crypto news and market coverage. Official site: https://www.coindesk.com/
+- [Cointelegraph](https://terminal.sennin.me/tool/cointelegraph/): Crypto news site. Official site: https://cointelegraph.com/
+- [Decrypt](https://terminal.sennin.me/tool/decrypt/): Crypto and Web3 news. Official site: https://decrypt.co/
+- [The Block](https://terminal.sennin.me/tool/the-block/): Crypto news and data. Official site: https://www.theblock.co/
+- [The Defiant](https://terminal.sennin.me/tool/the-defiant/): DeFi focused news. (Freemium) Official site: https://thedefiant.io/
+- [Wu Blockchain](https://terminal.sennin.me/tool/wu-blockchain/): Crypto news and insights, with weekly project updates. Official site: https://www.wublockchain.xyz/
+- [SEC Crypto Task Force](https://terminal.sennin.me/tool/sec-crypto-task-force/): US SEC page on crypto rules and statements. (Free) Official site: https://www.sec.gov/featured-topics/crypto-task-force
+- [Electric Capital Developer Report](https://terminal.sennin.me/tool/electric-capital-developer-report/): Open-source crypto developer counts by ecosystem. (Free) Official site: https://www.developerreport.com/
+- [Cactus](https://terminal.sennin.me/tool/cactus/): On-chain DAO governance. Formerly Tally. Official site: https://www.cactushq.xyz/
+- [Snapshot](https://terminal.sennin.me/tool/snapshot/): DAO proposals and off-chain votes. (Freemium) Official site: https://snapshot.box/
+
+### RWA
+
+- [Artemis RWA](https://terminal.sennin.me/tool/artemis-rwa/): Dashboard of tokenized RWA market cap by issuer and asset class, including Treasuries, credit, commodities and equities. (Freemium) Official site: https://www.artemis.ai/sectors/real-world-assets
+- [CoinGecko RWA Category](https://terminal.sennin.me/tool/coingecko-rwa-category/): Ranked list of RWA tokens. (Freemium) Official site: https://www.coingecko.com/en/categories/real-world-assets-rwa
+- [CoinMarketCap Tokenized Assets](https://terminal.sennin.me/tool/coinmarketcap-tokenized-assets/): Tokenized assets list with prices and market caps. (Freemium) Official site: https://coinmarketcap.com/view/tokenized-assets/
+- [DefiLlama RWA](https://terminal.sennin.me/tool/defillama-rwa/): TVL of real world asset protocols. (Freemium) Official site: https://defillama.com/rwa
+- [RWA.xyz](https://terminal.sennin.me/tool/rwa-xyz/): Data on tokenized treasuries, funds and other real-world assets. (Freemium) Official site: https://app.rwa.xyz/
+- [RWA.xyz Credit](https://terminal.sennin.me/tool/rwa-xyz-credit/): Data on tokenized credit products. (Freemium) Official site: https://app.rwa.xyz/credit
+- [RWA.xyz Stocks](https://terminal.sennin.me/tool/rwa-xyz-stocks/): Data on tokenized stocks and ETFs. (Freemium) Official site: https://app.rwa.xyz/stocks
+- [RWA.xyz Treasuries](https://terminal.sennin.me/tool/rwa-xyz-treasuries/): Data on tokenized U.S. Treasury funds, including value, holders and fund lists. (Freemium) Official site: https://app.rwa.xyz/treasuries
+- [Token Terminal Tokenized Assets](https://terminal.sennin.me/tool/token-terminal-tokenized-assets/): Market cap and other data for tokenized assets, including funds, stocks and commodities. (Freemium) Official site: https://tokenterminal.com/explorer/tokenized-assets
+
+### NFTs
+
+- [CryptoSlam](https://terminal.sennin.me/tool/cryptoslam/): NFT data aggregator with collection rankings by sales volume, top sales and blockchain rankings. Official site: https://www.cryptoslam.io/
+- [Magic Eden](https://terminal.sennin.me/tool/magic-eden/): Multi-chain NFT marketplace. Official site: https://magiceden.io/
+- [NFT Price Floor](https://terminal.sennin.me/tool/nft-price-floor/): Ranks NFT collections by market cap, with floor prices and trading stats. Official site: https://nftpricefloor.com/tr
+- [NFTScan](https://terminal.sennin.me/tool/nftscan/): Multi-chain NFT explorer with collection rankings, marketplace data and NFT portfolio view. Official site: https://nftscan.com/
+- [OpenSea](https://terminal.sennin.me/tool/opensea/): NFT marketplace with collection stats. (Referral link) Official site: https://opensea.io/
+
+### Other
+
+- [Bitbo](https://terminal.sennin.me/tool/bitbo/): Bitcoin charts and stats. (Free) Official site: https://bitbo.io/
+- [Clark Moody Bitcoin Dashboard](https://terminal.sennin.me/tool/clark-moody-bitcoin-dashboard/): One page dashboard of Bitcoin stats. Official site: https://bitcoin.clarkmoody.com/dashboard/
+- [mempool.space](https://terminal.sennin.me/tool/mempool-space/): Bitcoin mempool, fees and block explorer. Official site: https://mempool.space/
+- [rotki](https://terminal.sennin.me/tool/rotki/): Open source, local portfolio tracker. (Freemium) Official site: https://rotki.com/
+- [Bitcoin.org](https://terminal.sennin.me/tool/bitcoin-org/): Bitcoin basics, wallets and scam warnings. (Free) Official site: https://bitcoin.org/
+- [CoinGecko Learn](https://terminal.sennin.me/tool/coingecko-learn/): Guides on crypto basics and tools. Official site: https://www.coingecko.com/learn
+- [ethereum.org](https://terminal.sennin.me/tool/ethereum-org/): Official Ethereum learning site. (Free) Official site: https://ethereum.org/

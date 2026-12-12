@@ -2,7 +2,7 @@
 
 A public crypto directory at [terminal.sennin.me](https://terminal.sennin.me/).
 
-The page is one static file plus a JSON list. There is no framework, no analytics, and no third-party script. Live market figures in the ticker come from the visitor's browser calling CoinGecko and alternative.me, with a saved JSON fallback.
+The home page is one static file plus a JSON list, with static category, tool and changelog pages generated next to it. There is no framework. Google Analytics 4 measures page views and clicks (it is turned off on localhost). Live market figures in the ticker come from the visitor's browser calling CoinGecko and alternative.me, with a saved JSON fallback.
 
 ## Preview locally
 
@@ -48,6 +48,16 @@ Rules:
 To make an entry public, set `"status": "approved"` after you have reviewed it.
 
 `scripts/build_public_tools.py` builds the public list from a v2 research file. That file is not in this repo (the default path is `../tools-research/draft-list-2026-12-06.v2.json`, next to the repo folder), so without it the script stops with `FileNotFoundError`; pass `--src` to point at your own copy. Day to day, edit `data/tools.json` by hand. One-line switch in that script: `INCLUDE_BITCOIN_ORG` (set to false to drop Bitcoin.org and Bitcoin.org Avoid Scams). Use `--approve-all` only for the public launch list.
+
+## Static pages for search engines
+
+After editing `data/tools.json`, rebuild the crawlable pages:
+
+```bash
+python3 scripts/build_static_seo.py
+```
+
+It fills the marked blocks in `index.html` (tool list, categories, footer, JSON-LD, analytics tag) and rewrites `category/`, `tool/`, `changelog/`, `assets/terminal.css`, `llms.txt`, `sitemap.xml` and `robots.txt`. Only approved entries are published. The changelog comes from `git log`. Running it twice gives the same files.
 
 ## Fork and use your own domain
 
