@@ -23,7 +23,7 @@
     "The lock is not even mad. Just disappointed.",
     "Wrong combination. The vault yawned."
   ];
-  var REMINDER = "Reply \"Solved\" (no spoilers) under @huseyin1tekin's announcement post on X. 5 winners get $10 each on Solana.";
+  var REMINDER = "Reply \"Solved\" (no spoilers) under @huseyin1tekin's announcement post on X. 5 winners get $20 each on Solana.";
 
   var CSS = [
     ".hh-back{position:fixed;inset:0;z-index:2147483001;display:flex;align-items:center;justify-content:center;padding:16px;",
