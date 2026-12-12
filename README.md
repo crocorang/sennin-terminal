@@ -76,6 +76,8 @@ GitHub's guide: [Managing a custom domain for your GitHub Pages site](https://do
 
 The page uses local subset woff2 files of [Inter](https://github.com/rsms/inter), [Space Grotesk](https://github.com/floriankarsten/space-grotesk), and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), all under the SIL Open Font License 1.1. See `fonts/LICENSE.md`.
 
+Built by [Sennin](https://sennin.me).
+
 ## License
 
 MIT, see `LICENSE`.
