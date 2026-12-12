@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   var WORD = "aura";
-  var ENC = { salt: "s4EYx4X3oSb82gx8T6QCCw==", iv: "/dFvjVAx32o+Cs3t", ciphertext: "MCiHs/Riv/857dyHUhK0zyzZqYl6/ODivRX3qS42Aqfh5aLCCCOu9ZA=" };
+  var ENC = { salt: "Qr3s3B09WjGjNmlrHu9VSA==", iv: "bU/rQF6aoSTpwMLf", ciphertext: "FKcJ73QgOTYEzMYB5/c2aO2ikNSQ9+gdGPMs0037zxf8GIpwT86xKUE=" };
   var CLUE2 =
     "Inside Sennin Terminal live over a hundred tools. One is named after a number you dial in panic, " +
     "built by guardians who step in while the thieves are still inside the vault. " +
