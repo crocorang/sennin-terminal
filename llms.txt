@@ -94,7 +94,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [Bubblemaps](https://terminal.sennin.me/tool/bubblemaps/): Bubble maps of top holders and linked wallets. (Free) Official site: https://bubblemaps.io/
 - [DeBank](https://terminal.sennin.me/tool/debank/): Look up any EVM wallet's tokens and DeFi positions. Official site: https://debank.com/
 - [HyperTracker](https://terminal.sennin.me/tool/hypertracker/): Hyperliquid wallet and whale tracker: positions, PnL, liquidation risk, leaderboards and whale alerts. (Freemium) Official site: https://hypertracker.io/
-- [Nansen](https://terminal.sennin.me/tool/nansen/): Track labeled wallets and smart money movements. Official site: https://www.nansen.ai/
+- [Nansen](https://terminal.sennin.me/tool/nansen/): Track labeled wallets and smart money movements. (Freemium) Official site: https://www.nansen.ai/
 - [Artemis](https://terminal.sennin.me/tool/artemis/): Chain and app metrics like users, fees and flows. (Freemium) Official site: https://www.artemis.ai/
 - [CryptoQuant](https://terminal.sennin.me/tool/cryptoquant/): Exchange flows, miner and stablecoin metrics. (Freemium) Official site: https://cryptoquant.com/
 - [Dune](https://terminal.sennin.me/tool/dune/): Community dashboards on blockchain data. (Freemium) Official site: https://dune.com/

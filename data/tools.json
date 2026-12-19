@@ -1109,7 +1109,7 @@
       "sub": "wallet-tracking",
       "desc": "Track labeled wallets and smart money movements.",
       "desc_tr": "Akıllı para ve cüzdan hareketlerini takip etme.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
