@@ -5,7 +5,7 @@
     "checked_at": "2026-12-08",
     "schema_version": 2,
     "default_lang": "en",
-    "count": 135,
+    "count": 136,
     "category_order": [
       "market",
       "security",
@@ -1806,6 +1806,21 @@
       "added": "2026-12-06",
       "logo": "assets/logos/futurepost.png",
       "x": "futurepost"
+    },
+    {
+      "id": "how-bullish-2026",
+      "name": "How Bullish Was Your 2026?",
+      "url": "https://bullish.sennin.me/",
+      "official_url": "https://bullish.sennin.me/",
+      "category": "social-mindshare",
+      "sub": "",
+      "desc": "Scores how bullish or bearish any Crypto Twitter handle's 2026 posts were across 10 tiers, with a shareable card and leaderboard.",
+      "desc_tr": "Herhangi bir Kripto Twitter hesabının 2026 paylaşımlarını 10 kademede bullish veya bearish olarak puanlar, paylaşılabilir kart ve liderlik tablosu sunar.",
+      "access": "free",
+      "ref": false,
+      "status": "approved",
+      "added": "2026-12-20",
+      "x": "huseyin1tekin"
     },
     {
       "id": "kaito",

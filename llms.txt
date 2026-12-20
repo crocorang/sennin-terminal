@@ -1,6 +1,6 @@
 # Sennin Terminal
 
-> A crypto directory of 135 sites for prices, security, token data, charts, on-chain research and more, in 13 categories. Built and kept up by Sennin. List last checked 2026-12-08.
+> A crypto directory of 136 sites for prices, security, token data, charts, on-chain research and more, in 13 categories. Built and kept up by Sennin. List last checked 2026-12-08.
 
 - Site: https://terminal.sennin.me/
 - Creator: Sennin, X @huseyin1tekin (https://x.com/huseyin1tekin), https://sennin.me
@@ -21,7 +21,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [Memecoins](https://terminal.sennin.me/category/memecoins/): 11 sites
 - [Airdrops](https://terminal.sennin.me/category/airdrops/): 6 sites (Points tracking, Eligibility checkers)
 - [DeFi](https://terminal.sennin.me/category/defi/): 11 sites (TVL and yields, DEX screeners, Stablecoins, L2 and bridges, Gas)
-- [Social & mindshare](https://terminal.sennin.me/category/social-mindshare/): 8 sites
+- [Social & mindshare](https://terminal.sennin.me/category/social-mindshare/): 9 sites
 - [Research & news](https://terminal.sennin.me/category/research-news/): 17 sites (Reports, News, Regulation, Dev activity, Governance)
 - [RWA](https://terminal.sennin.me/category/rwa/): 9 sites
 - [NFTs](https://terminal.sennin.me/category/nft/): 5 sites
@@ -149,6 +149,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [Ethos](https://terminal.sennin.me/tool/ethos/): On-chain reputation and reviews for crypto accounts. Official site: https://www.ethos.network/
 - [Frontrun](https://terminal.sennin.me/tool/frontrun/): Chrome extension that adds wallet labels and X insights, plus an onchain trading wallet on terminals such as Axiom, GMGN and Dexscreener. (Freemium) Official site: https://www.frontrun.pro/
 - [Futurepost](https://terminal.sennin.me/tool/futurepost/): Crypto X smart score and audience stats for any account. (Freemium) Official site: https://futurepost.ai/
+- [How Bullish Was Your 2026?](https://terminal.sennin.me/tool/how-bullish-2026/): Scores how bullish or bearish any Crypto Twitter handle's 2026 posts were across 10 tiers, with a shareable card and leaderboard. (Free) Official site: https://bullish.sennin.me/
 - [Kaito](https://terminal.sennin.me/tool/kaito/): Mindshare leaderboards, smart follower data and Kaito Studio for creators. Yaps ended Jan 2026. (Invite link) Official site: https://kaito.ai/
 - [LunarCrush](https://terminal.sennin.me/tool/lunarcrush/): Social activity and sentiment data for coins. (Paid) Official site: https://lunarcrush.com/
 - [Sorsa](https://terminal.sennin.me/tool/sorsa/): Crypto X score based on who follows an account. Formerly TweetScout. (Freemium) Official site: https://sorsa.io/
