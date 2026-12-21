@@ -67,7 +67,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [CoinMarketCal](https://terminal.sennin.me/tool/coinmarketcal/): Calendar of crypto project events. (Freemium) Official site: https://coinmarketcal.com/
 - [DefiLlama Treasuries](https://terminal.sennin.me/tool/defillama-treasuries/): Treasury holdings of crypto protocols. (Freemium) Official site: https://defillama.com/treasuries
 - [Token Terminal](https://terminal.sennin.me/tool/token-terminal/): Fees, revenue and other financial data for crypto projects. (Freemium) Official site: https://tokenterminal.com/
-- [CryptoRank](https://terminal.sennin.me/tool/cryptorank/): Fundraising, token sales, unlocks and fund portfolios. Official site: https://cryptorank.io/
+- [CryptoRank](https://terminal.sennin.me/tool/cryptorank/): Fundraising, token sales, unlocks and fund portfolios. (Freemium) Official site: https://cryptorank.io/
 - [DefiLlama Raises](https://terminal.sennin.me/tool/defillama-raises/): Funding rounds with amount, date and investors. (Freemium) Official site: https://defillama.com/raises
 - [ICO Analytics](https://terminal.sennin.me/tool/ico-analytics/): Upcoming token generation events and token sales, recently launched tokens and recent private fundraising. Official site: https://icoanalytics.org/
 - [ICO Drops](https://terminal.sennin.me/tool/ico-drops/): Calendar of token sales and their terms. Official site: https://icodrops.com/

@@ -789,7 +789,7 @@
       "sub": "fundraising",
       "desc": "Fundraising, token sales, unlocks and fund portfolios.",
       "desc_tr": "Fonlama, token satışları, kilit açılımları ve fon portföyleri.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
