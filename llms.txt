@@ -59,7 +59,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 ### Token data
 
 - [CoinMarketCap Token Unlocks](https://terminal.sennin.me/tool/coinmarketcap-token-unlocks/): Upcoming token unlocks list. (Freemium) Official site: https://coinmarketcap.com/token-unlocks/
-- [CryptoRank Token Unlocks](https://terminal.sennin.me/tool/cryptorank-token-unlocks/): Calendar of upcoming token unlocks. Official site: https://cryptorank.io/token-unlock
+- [CryptoRank Token Unlocks](https://terminal.sennin.me/tool/cryptorank-token-unlocks/): Calendar of upcoming token unlocks. (Freemium) Official site: https://cryptorank.io/token-unlock
 - [DefiLlama Calendar](https://terminal.sennin.me/tool/defillama-calendar/): Calendar of unlocks, events and macro dates. (Freemium) Official site: https://defillama.com/calendar
 - [DefiLlama Unlocks](https://terminal.sennin.me/tool/defillama-unlocks/): Token unlock and vesting calendar. (Freemium) Official site: https://defillama.com/unlocks
 - [DropsTab Vesting](https://terminal.sennin.me/tool/dropstab-vesting/): Token unlock and vesting schedules. Official site: https://dropstab.com/vesting

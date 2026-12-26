@@ -661,7 +661,7 @@
       "sub": "unlocks",
       "desc": "Calendar of upcoming token unlocks.",
       "desc_tr": "Yaklaşan token kilit açılımları takvimi.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
