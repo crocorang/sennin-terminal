@@ -121,7 +121,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 
 ### Airdrops
 
-- [CryptoRank Drophunting](https://terminal.sennin.me/tool/cryptorank-drophunting/): Tracked airdrop campaigns with tasks and status. Official site: https://cryptorank.io/drophunting
+- [CryptoRank Drophunting](https://terminal.sennin.me/tool/cryptorank-drophunting/): Tracked airdrop campaigns with tasks and status. (Freemium) Official site: https://cryptorank.io/drophunting
 - [DefiLlama Airdrops](https://terminal.sennin.me/tool/defillama-airdrops/): List of protocols without a token that may airdrop later. (Freemium) Official site: https://defillama.com/airdrops
 - [DropsTab Activities](https://terminal.sennin.me/tool/dropstab-activities/): Ongoing airdrop and testnet activities by project. Official site: https://dropstab.com/activities
 - [Layer3](https://terminal.sennin.me/tool/layer3/): On-chain quests and campaigns from crypto projects. Official site: https://layer3.xyz/

@@ -1464,7 +1464,7 @@
       "sub": "points-tracking",
       "desc": "Tracked airdrop campaigns with tasks and status.",
       "desc_tr": "Takip edilen airdrop kampanyaları, görevleri ve durumları.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
