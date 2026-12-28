@@ -5,7 +5,7 @@
     "checked_at": "2026-12-08",
     "schema_version": 2,
     "default_lang": "en",
-    "count": 136,
+    "count": 135,
     "category_order": [
       "market",
       "security",
@@ -2142,22 +2142,6 @@
       "added": "2026-12-06",
       "logo": "assets/logos/snapshot.png",
       "x": "SnapshotLabs"
-    },
-    {
-      "id": "artemis-rwa",
-      "name": "Artemis RWA",
-      "url": "https://www.artemis.ai/sectors/real-world-assets",
-      "official_url": "https://www.artemis.ai/sectors/real-world-assets",
-      "category": "rwa",
-      "sub": "",
-      "desc": "Dashboard of tokenized RWA market cap by issuer and asset class, including Treasuries, credit, commodities and equities.",
-      "desc_tr": "İhraççı ve varlık sınıfına göre tokenize RWA piyasa değeri panosu: hazine, kredi, emtia ve hisse dahil.",
-      "access": "freemium",
-      "ref": false,
-      "status": "approved",
-      "added": "2026-12-06",
-      "logo": "assets/logos/artemis.png",
-      "x": "artemis"
     },
     {
       "id": "coingecko-rwa-category",

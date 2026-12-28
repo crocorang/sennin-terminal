@@ -1,6 +1,6 @@
 # Sennin Terminal
 
-> A crypto directory of 136 sites for prices, security, token data, charts, on-chain research and more, in 13 categories. Built and kept up by Sennin. List last checked 2026-12-08.
+> A crypto directory of 135 sites for prices, security, token data, charts, on-chain research and more, in 13 categories. Built and kept up by Sennin. List last checked 2026-12-08.
 
 - Site: https://terminal.sennin.me/
 - Creator: Sennin, X @huseyin1tekin (https://x.com/huseyin1tekin), https://sennin.me
@@ -23,7 +23,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [DeFi](https://terminal.sennin.me/category/defi/): 11 sites (TVL and yields, DEX screeners, Stablecoins, L2 and bridges, Gas)
 - [Social & mindshare](https://terminal.sennin.me/category/social-mindshare/): 9 sites
 - [Research & news](https://terminal.sennin.me/category/research-news/): 17 sites (Reports, News, Regulation, Dev activity, Governance)
-- [RWA](https://terminal.sennin.me/category/rwa/): 9 sites
+- [RWA](https://terminal.sennin.me/category/rwa/): 8 sites
 - [NFTs](https://terminal.sennin.me/category/nft/): 5 sites
 - [Other](https://terminal.sennin.me/category/other/): 7 sites (Bitcoin, Tax and portfolio, Education)
 
@@ -176,7 +176,6 @@ Some entries are invite or referral links. They are labelled on the site and bel
 
 ### RWA
 
-- [Artemis RWA](https://terminal.sennin.me/tool/artemis-rwa/): Dashboard of tokenized RWA market cap by issuer and asset class, including Treasuries, credit, commodities and equities. (Freemium) Official site: https://www.artemis.ai/sectors/real-world-assets
 - [CoinGecko RWA Category](https://terminal.sennin.me/tool/coingecko-rwa-category/): Ranked list of RWA tokens. (Freemium) Official site: https://www.coingecko.com/en/categories/real-world-assets-rwa
 - [CoinMarketCap Tokenized Assets](https://terminal.sennin.me/tool/coinmarketcap-tokenized-assets/): Tokenized assets list with prices and market caps. (Freemium) Official site: https://coinmarketcap.com/view/tokenized-assets/
 - [DefiLlama RWA](https://terminal.sennin.me/tool/defillama-rwa/): TVL of real world asset protocols. (Freemium) Official site: https://defillama.com/rwa
