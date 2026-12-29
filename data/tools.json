@@ -1013,7 +1013,7 @@
       "sub": "",
       "desc": "Filter crypto coins by price, volume and indicators.",
       "desc_tr": "Kripto paraları fiyat, hacim ve indikatörlere göre filtrele.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",

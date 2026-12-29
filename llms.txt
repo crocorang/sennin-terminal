@@ -84,7 +84,7 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [Hyblock Capital](https://terminal.sennin.me/tool/hyblock-capital/): Liquidation levels and order book analytics. (Freemium) Official site: https://hyblockcapital.com/
 - [Laevitas](https://terminal.sennin.me/tool/laevitas/): Derivatives analytics: options, perps and prediction markets. Official site: https://www.laevitas.ch/
 - [TradingView Crypto Heatmap](https://terminal.sennin.me/tool/tradingview-crypto-heatmap/): Heatmap of crypto coins by size and daily change. (Freemium) Official site: https://www.tradingview.com/heatmap/crypto/
-- [TradingView Crypto Screener](https://terminal.sennin.me/tool/tradingview-crypto-screener/): Filter crypto coins by price, volume and indicators. Official site: https://www.tradingview.com/crypto-coins-screener/
+- [TradingView Crypto Screener](https://terminal.sennin.me/tool/tradingview-crypto-screener/): Filter crypto coins by price, volume and indicators. (Freemium) Official site: https://www.tradingview.com/crypto-coins-screener/
 
 ### Whales & on-chain
 
