@@ -2440,7 +2440,7 @@
       "sub": "education",
       "desc": "Guides on crypto basics and tools.",
       "desc_tr": "Kripto temelleri ve araçlar üzerine rehberler.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",

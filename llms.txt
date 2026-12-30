@@ -200,5 +200,5 @@ Some entries are invite or referral links. They are labelled on the site and bel
 - [mempool.space](https://terminal.sennin.me/tool/mempool-space/): Bitcoin mempool, fees and block explorer. Official site: https://mempool.space/
 - [rotki](https://terminal.sennin.me/tool/rotki/): Open source, local portfolio tracker. (Freemium) Official site: https://rotki.com/
 - [Bitcoin.org](https://terminal.sennin.me/tool/bitcoin-org/): Bitcoin basics, wallets and scam warnings. (Free) Official site: https://bitcoin.org/
-- [CoinGecko Learn](https://terminal.sennin.me/tool/coingecko-learn/): Guides on crypto basics and tools. Official site: https://www.coingecko.com/learn
+- [CoinGecko Learn](https://terminal.sennin.me/tool/coingecko-learn/): Guides on crypto basics and tools. (Freemium) Official site: https://www.coingecko.com/learn
 - [ethereum.org](https://terminal.sennin.me/tool/ethereum-org/): Official Ethereum learning site. (Free) Official site: https://ethereum.org/
