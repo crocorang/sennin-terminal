@@ -981,7 +981,7 @@
       "sub": "",
       "desc": "Derivatives analytics: options, perps and prediction markets.",
       "desc_tr": "Türev analizleri: opsiyon, perp ve tahmin piyasaları.",
-      "access": "unknown",
+      "access": "freemium",
       "ref": false,
       "status": "approved",
       "added": "2026-12-06",
